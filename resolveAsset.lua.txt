@@ -1,0 +1,5731 @@
+--[[
+   █████╗        ██╗   ██╗ ████████╗     ██╗  ██╗
+ ██      ██╗      ██║   ██║     ╚██╔══╝    ╚██╗██╔╝
+ ███████║      ██║   ██║       ██║             ╚███╔╝ 
+ ██╔══██║      ██║   ██║       ██║             ██╔██╗ 
+ ██║    ██║     ╚██████╔╝     ██║           ██╔╝ ██╗
+╚═╝   ╚═╝        ╚═════╝        ╚═╝            ╚═╝  ╚═╝
+
+        QQ：1693323219
+
+        by：咖猫
+--]]
+
+return (function(...)
+	local h = {
+			"S`S:-l`9CRk!::S*",
+			"S\\0#1",
+			"SOb3_*\\mT@jt]3R6",
+			"SOk#3e!F&lmLs",
+			"StB7Vd",
+			"SOkeMsV`%*M=(\'@+_UZ",
+			"S_jjPR",
+			"SJn!_A\\_(Ic",
+			"S<0u8&Fg>:Nl,+I5<0k-/?V&H-PVnjO",
+			"SBOn#o`BR&Utb",
+			"SDV\\t5=Dpo(_fGl\"`Mlj^`Obo;`;$",
+			"SBJ!BP_$m&nN,j%",
+			"S\\Wmab`23",
+			"SD+ol7!XAC*L*[rp",
+			"SO4Fq*_Z+k\"ZpdZ+",
+			"SV0bY*BuQOB=g_iq",
+			"SDTofe\\%;]H`2=PX`Ml:j",
+			"SD)-.TtB7K?`Ml4CZ7?+BD5o?h",
+			"S\\!Y7V",
+			"SJn6@Ftg%_",
+			"S=/I>3\\E1",
+			"St]d&YLu",
+			"St#_lb`OM",
+			"SJn!_S",
+			"SD+olg_Y>N0`s2",
+			"SB\'@\\Ft()YO=dM$",
+			"S\\?=9kL7$BsVT*m!\\W`",
+			"S=(_1:",
+			"SB2NKVLG(Uc`s+J?t#`",
+			"S\\L2AJ",
+			"S9/BMEMb_incU:L1Nc",
+			"SB2NKVLG(#jLGG-#=PgKdt-qE-=(\'4#",
+			"SD%p^T\\t&Jpt-C\\E",
+			"S`J\\i",
+			"SZ[Fm^",
+			"S`sb-8_3",
+			"St#M6q9(Lc`DOHTmM,",
+			"SLLZ1K`]\'[5BM5&Ecb\\",
+			"SO!!gO",
+			"SZ`5Q4",
+			"SM\"lgA",
+			"S=/(SX",
+			"S\\mT@Q_)",
+			"S_fqR",
+			"S\\!tuotN",
+			"S=<9.6LGE",
+			"SD)-.TtB7K?`Mlb",
+			"SMU%TG\\_(Ic",
+			"SMf;W\'tC!ldtCceRtb",
+			"S9]MoIL*jrW=AOcWtC-",
+			"S_fq6B",
+			"SMY<Zn\\We(*`\'6)",
+			"S>Y0X3\\LFXhE-!I17C2u!h#Gjdd\"/?8H)jtiaG",
+			"SD,lKIZ3$X^_\"n#T_\"^_",
+			"ScNOknVE=IXNJ>\'N",
+			"S:Q&S2DOf<(i(&S5\\C",
+			"SDV\\t5=Dpo(_fGk@!nV5F",
+			"S`o;!X",
+			"SM>)MY\\9",
+			"SDID8?t-YXqtb",
+			"SD5o&CtC!lWNV7#\"ZH0?",
+			"S9C-a",
+			"S>K[k<c,",
+			"SJXq=e_UZ",
+			"SDI&Lnt]3Cu`MC-s`a",
+			"SJQ!_EtC!lHLNgn:`25",
+			"SJhlr",
+			"SDIB.\'B;aF",
+			"SigpXS",
+			"SDV\\_MtN",
+			"S!Z]`Z\\[&U3M1:bKL_D",
+			"S9gQG%Lp8l9!8tu2J=",
+			"SOkeMsDIDKILHK",
+			"SD5eK*BJoj!`s2",
+			"SO*(GE_Y-C",
+			"SOWn`(JY_BSMWBQ%",
+			"SVmuko\\mTg+tN",
+			"SM\"6Dgt@Q2#tN",
+			"Si<\\#Y",
+			"SMY&p3!1&",
+			"SBs1\"b=D\"aIJh9&tiW",
+			"SO!obcLG(Wm",
+			"St9N%V`C),HJXqiuJ>B",
+			"S9C--_`Ju2?",
+			"SOkeMsOb3_*\\mT@jt]3R6",
+			"Si@kL1!YR2\'NR_.",
+			"SMU%,E\\_8<<_$#",
+			"SLk^f%Ls",
+			"SDIDKILWDPA\\EbN,tN",
+			"SO4Fq*_\\qES_I",
+			"SJ:9.h",
+			"S\\!=Dk",
+			"SD+UdJ!7",
+			"SObIl",
+			"St#m!0Lu",
+			"SV0bY*",
+			"S9]2&UtN",
+			"SOkeMs\\WF%",
+			"S`o;!XObIl",
+			"S\\0]LrV`N/F!Q\\gK:hu",
+			"SDIDKILHK",
+			"S5Rhe=te%P@=P@63_Yg",
+			"S`uN>2=@P",
+			"SOkeMsVm2EXLkhg",
+			"SBDk1$i8otacre2FM)",
+			"S:rR\\#c,",
+			"SDIDKILu",
+			"SZt07/tN",
+			"SLKJ(\\5[BM7Z+_8s\\?@",
+			"S>Y0X3\\LFXh9gu(-iFt,$B9)QVkF+C:OGM\"8teb!*_Y[skDTof$_UZ",
+			"Si@k@l",
+			"Sc_)B!JY`",
+			"SBshUE`M]51!A^",
+			"SOkeMsD)-=<_Yb",
+			"S9]2&Ut@QHT_U=G^L*>b3Z<",
+			"SOkeMsM\"lgA",
+			"SB2NK`tC_;j`25",
+			"Si>,&MJ\"hCT`s<r%DQ",
+			"SMf;W\'tC!j\'_$Y",
+			"St/#K__Z\\mN_Y>A3tb",
+			"S9]2&UtP!=g_Y-u",
+			"SDV\\t5",
+			"SJASiTtN",
+			"SBuh6?",
+			"S\\0#NDtC`",
+			"SMf;#H\\tNK@Lk^;j",
+			"SM\"J[1\\!tYq",
+			"SJnlbW_KK>=\\^\'T(",
+			"SDSrA!LrH",
+			"SLk^@#",
+			"SBuQ>KBe7\"O",
+			"SJAVIut]3]",
+			"SO!#7%`JS0W_UZ",
+			"Sd*dQO]sn^mhCNpd8KL0:h8p@VUjHGa",
+			"SB\'@rhB\'@&r\\`>Ee!A^",
+			"S>Y0X3\\LFA9D+1VI=1DhSLu",
+			"Sto[.%\\_(Ic",
+			"SJn6@G",
+			"SD)-.TtB7K?`Ml4@_\"s2",
+			"SO!ob.`MUU",
+			"S8*$Cged\"6iI>ar.",
+			"S\\L:YR!=",
+			"SM\"6nIt]+RH=W",
+			"S=@])9\\,d;4LrraL=(mf%\\lYUBtC_J._UUN4\\V26t_0Y&@LGrasQ[suT9/<QptnMgm`<4m]>YuT3tc3_^cL5(\'>d^k[cm?![QkV&m:Npkp:Fa!->De3`_\"sn+`M=J\"`/<tV`a",
+			"SLr8i9=@H>%QHhjjN,-VSD%p^T\\V0l//SZjsZOfIO>f!Ns>YJu",
+			"SB2NK:tCF)&_fK>q\\LB",
+			"Sck:_,LNbZEZ[XT*9cJ",
+			"SBshUE`M]EFt94:6",
+			"S>Y0X3\\LFA9i@k)FtC!JW=W",
+			"S>Y0X3\\LFXh=@?*",
+			"SD,!-!",
+			"S_Y6(?D3Go?>@6&a",
+			"SNMf0ucro5T:K;sMJ[",
+			"S8*YEo7+h-OHL9ejd^O:(hhP<KaG",
+			"SJ8Dt)=Pg?;B@.c0",
+			"SOkeMsiP\'!t!7",
+			"SJn6@GtC_A",
+			"SDI@rN\\!*",
+			"S)SfF*tB73",
+			"SO!#gsLGbNa",
+			"SV_YX/=ahJ?c$?[_QZa",
+			"SJnl$\"L*>O(B\'@?C",
+			"SMUIdetC_;j`25",
+			"S=(EC;",
+			"SB2%BZDS*RZ",
+			"SLkOO&!7",
+			"SLGdnJ",
+			"SD+1\\7LGD/",
+			"S9<p#+BBAL4B9D1%ca^",
+			"St#EXbM\"6DgtN",
+			"S_ZOsV!c4f,9BN-mBY",
+			"S\\^mZJ_$[",
+			"SO!!gO:[",
+			"SVi",
+			"SD5o?h",
+			"S:>DVA9qmVb_\"^Og",
+			"S))>FR`OD1%\\9",
+			"ScWuIPQ=>,\':b!o$>Y[",
+			"S!nOW&\\^mZJ_$[",
+			"S5Rhe=teR",
+			"Sig$4@\\_(u^",
+			"S",
+			"SLk#",
+			"S\\_<(=L*CL0",
+			"StBl0RDRrdkNR>s:9N",
+			"SB2NKJ_Yob/i@kL1\\_(Ic",
+			"SOZ<]n_X40tBOnGEL*C^[`25",
+			"SDID8?t-YY",
+			"SMY<Zn\\W-",
+			"SM$=G=`o;:*",
+			"S_jjhs=L",
+			"S9its&B2NG",
+			"S9]2&UtPJh7\\_<%",
+			"S=<fUoLG\'",
+			"Si8s6StC\'&4`JhdftC_;j`25",
+			"S9C[Dr=8dXf_Y3",
+			"Sig[DW",
+			"S9i$GS_$;DRMU%$2JXq=K",
+			"SLr8ip\\m+#B=d>BS>a5\\Z:b\'6N>Y9",
+			"St#EXbM\\rp",
+			"S8AD<5FcXI4HL9ej",
+			"SBMKD*",
+			"S:LHVqc,",
+			"SDID8rt]3CKLGDb9tB7G",
+			"St#EXbBMKD*",
+			"SD,1:Z_Y]I&=<9R",
+			"SZ.Yp7BimGLBqK.%",
+			"S8*C$A\'n>T2@U\\8F8AN\\,aA-",
+			"SLk^u2!7",
+			"SDIDKILWDPA\\EbN,tgDC?LbCNj\\9",
+			"SDV\\2NVi",
+			"SDI-^r",
+			"S9C[Cd`M7-K",
+			"SDV\\_Mt@Q(G\\9",
+			"SZ`5ha",
+			"S`sD%UidqI#D5>&GV#",
+			"SO*IbALbCGVM\"lgA",
+			"SDV\\t5time4",
+			"S_jjT",
+			"SBuQ>K",
+			"SDIB.EtC!?ut94:4",
+			"SJQ!_EtC!lHLNgn:`2tMLN,-Hi_UZ",
+			"S)SfZe",
+			"Sc6VPoc,",
+			"SBuFo]tN",
+			"SD5o&CtC`",
+			"S4R$bYJY`",
+			"SLrWns_Y,",
+			"SV`bq-cb4!dt(G%4O[R",
+			"SM$=Gu\\9",
+			"SDTUqU`JP!8Lu",
+			"SLr8ip\\m+#B=d>BS>m",
+			"SOkeMsV?)dO=(\'@+_UZ",
+			"SM\"77u=<Bg",
+			"S9dcilO7hG)D)GLY",
+			"SBJ!BP_$m`PL*ar[=<`d",
+			"SMY<ZHt@^a@_j-ebLs",
+			"SO=.W\\Vt_q)iDdahM\"(",
+			"SZ6ak-\\);glJfYln",
+			"S_$hDKB\'/+fJjCc,Dh",
+			"S99nOCOb%cH",
+			"S4R$M$",
+			"S!AG1=_mG4b9]inm",
+			"SOkeMs",
+			"SJAVIut]3CW`JL\"r",
+			"S=d!pkV69lt\\0$N(!=",
+			"SMYNMItDt",
+			"SDTp#Z=F;pqJF_*DMI",
+			"S>fD",
+			"SVC",
+			"SJn6@GtC!JW=W",
+			"S`-Ti7ckn^?_EP;N`u\'",
+			"S=(_.+Ls",
+			"SON_E<9C[Un\\t<rdZpdZ+",
+			"S)Sf\'H_)",
+			"SDID1N",
+			"SDV\\*1tC!0u\\9",
+			"SM\"6DgtN",
+			"SdbdL)]5*\'@FOcf^djp2W1<lT7hCfriaA]r",
+			"SDTUqU`JP!8LlV(Nt-d",
+			"S_>isQtb",
+			"S`\'(",
+			"SDT:jutC`",
+			"St#EXbJFkQ?tC-",
+			"S:^t/&c,",
+			"S9]2&Utg)htt]E",
+			"Si@k)Ft-d",
+		};
+	for o, N in ipairs({ { 1, 267 }, { 1, 75 }, { 76, 267 } }) do
+		while N[1] < N[2] do
+			h[N[1]], h[N[2]], N[1], N[2] = h[N[2]], h[N[1]], N[1] + 1, N[2] - 1;
+		end;
+	end;
+	local function o(o)
+		return h[o + 6203];
+	end;
+	do
+		local o = string.sub;
+		local N = table.concat;
+		local x = type;
+		local R = table.insert;
+		local m = string.len;
+		local p = {
+				R = 1,
+				r = 64,
+				i = 24,
+				J = 25,
+				B = 22,
+				[")"] = 30,
+				j = 13,
+				[">"] = 15,
+				P = 46,
+				["^"] = 9,
+				l = 61,
+				F = 44,
+				Y = 69,
+				["#"] = 78,
+				X = 70,
+				e = 52,
+				a = 14,
+				n = 72,
+				s = 81,
+				H = 59,
+				C = 51,
+				g = 47,
+				["@"] = 48,
+				p = 4,
+				A = 71,
+				O = 27,
+				["2"] = 80,
+				["]"] = 50,
+				G = 66,
+				["("] = 20,
+				d = 74,
+				["+"] = 83,
+				["="] = 33,
+				[","] = 2,
+				o = 79,
+				W = 63,
+				["!"] = 34,
+				["/"] = 19,
+				[":"] = 16,
+				Q = 18,
+				T = 56,
+				c = 17,
+				["9"] = 23,
+				["8"] = 73,
+				["3"] = 84,
+				["5"] = 29,
+				["&"] = 76,
+				b = 11,
+				["7"] = 60,
+				f = 40,
+				N = 39,
+				I = 57,
+				["["] = 5,
+				["6"] = 6,
+				D = 21,
+				U = 42,
+				_ = 35,
+				["0"] = 7,
+				u = 54,
+				q = 77,
+				["\\"] = 37,
+				["$"] = 41,
+				M = 26,
+				Z = 38,
+				m = 8,
+				[";"] = 82,
+				["%"] = 3,
+				["`"] = 31,
+				h = 45,
+				["."] = 0,
+				["*"] = 65,
+				k = 10,
+				t = 32,
+				K = 67,
+				["<"] = 75,
+				S = 55,
+				["\""] = 68,
+				["4"] = 12,
+				L = 36,
+				["-"] = 49,
+				["?"] = 58,
+				["\'"] = 53,
+				E = 62,
+				V = 28,
+				["1"] = 43,
+			};
+		local K = string.char;
+		local c = {
+				["3"] = 23,
+				["7"] = 51,
+				G = 5,
+				["9"] = 60,
+				D = 10,
+				I = 59,
+				["+"] = 55,
+				W = 30,
+				a = 19,
+				x = 37,
+				O = 21,
+				U = 41,
+				N = 2,
+				Q = 15,
+				E = 9,
+				B = 12,
+				C = 28,
+				r = 49,
+				d = 63,
+				["2"] = 1,
+				["0"] = 0,
+				S = 45,
+				e = 31,
+				w = 39,
+				A = 46,
+				v = 7,
+				Z = 13,
+				K = 48,
+				z = 17,
+				R = 26,
+				["5"] = 20,
+				i = 56,
+				m = 32,
+				F = 34,
+				c = 27,
+				T = 6,
+				k = 24,
+				y = 62,
+				Y = 61,
+				H = 22,
+				l = 8,
+				["4"] = 57,
+				M = 40,
+				q = 18,
+				n = 42,
+				L = 33,
+				["6"] = 4,
+				["8"] = 43,
+				J = 44,
+				g = 16,
+				p = 29,
+				f = 3,
+				h = 53,
+				P = 11,
+				t = 25,
+				["1"] = 47,
+				V = 58,
+				["/"] = 35,
+				s = 38,
+				o = 14,
+				X = 54,
+				j = 52,
+				u = 36,
+				b = 50,
+			};
+		local Y = h;
+		local j = math.floor;
+		for h = 1, #Y, 1 do
+			local H = Y[h];
+			if x(H) == "string" then
+				local x = o(H, 1, 1);
+				if x == "k" then
+					H = o(H, 2);
+					local x = m(H);
+					local p = {};
+					local a = 1;
+					local r = 0;
+					local b = 0;
+					while a <= x do
+						local h = o(H, a, a);
+						local N = c[h];
+						if N then
+							r = r + N * (64 ^ ((3 - b)));
+							b = b + 1;
+							if b == 4 then
+								b = 0;
+								local h = j(r / 65536);
+								local o = j((r % 65536) / 256);
+								local N = r % 256;
+								R(p, K(h, o, N));
+								r = 0;
+							end;
+						elseif h == "=" then
+							R(p, K(j(r / 65536)));
+							if a >= x or o(H, a + 1, a + 1) ~= "=" then
+								R(p, K(j((r % 65536) / 256)));
+							end;
+							break;
+						end;
+						a = a + 1;
+					end;
+					Y[h] = N(p);
+				elseif x == "S" then
+					H = o(H, 2);
+					local x = m(H);
+					local c = {};
+					local a = 1;
+					while a <= x do
+						local h = (x - a) + 1;
+						local N = h >= 5 and 5 or h;
+						local m = 0;
+						local Y = N > 1;
+						for h = 0, 4, 1 do
+							local x;
+							if h < N then
+								local N = o(H, a + h, a + h);
+								x = p[N];
+								if not x then
+									Y = false;
+									break;
+								end;
+							else
+								x = 84;
+							end;
+							m = m * 85 + x;
+						end;
+						if Y then
+							local h = j(m / 16777216) % 256;
+							local o = j(m / 65536) % 256;
+							local x = j(m / 256) % 256;
+							local p = m % 256;
+							if N == 5 then
+								R(c, K(h, o, x, p));
+							elseif N == 4 then
+								R(c, K(h, o, x));
+							elseif N == 3 then
+								R(c, K(h, o));
+							elseif N == 2 then
+								R(c, K(h));
+							end;
+						end;
+						a = a + N;
+					end;
+					Y[h] = N(c);
+				end;
+			end;
+		end;
+	end;
+	return (function(K, x, p, h, R, c, m, L, d, r, Q, V, b, J, W, H, O, a, g, z, Y, N, j, v)
+		d, v, L, O, W, N, Y, g, a, z, J, H, b, r, V, j, Q = function(h)
+				j[h] = j[h] - 1;
+				if 0 == j[h] then
+					j[h], Y[h] = nil, nil;
+				end;
+			end, function(h, o)
+				local x = r(o);
+				local R = function(R, m, p, K, c, Y, j, H, a)
+						return N(h, {
+							R,
+							m,
+							p,
+							K,
+							c,
+							Y,
+							j,
+							H,
+							a,
+						}, o, x);
+					end;
+				return R;
+			end, function(h, o)
+				local x = r(o);
+				local R = function(R, m, p, K, c, Y)
+						return N(h, {
+							R,
+							m,
+							p,
+							K,
+							c,
+							Y,
+						}, o, x);
+					end;
+				return R;
+			end, function(h, o)
+				local x = r(o);
+				local R = function(R, m)
+						return N(h, { R, m }, o, x);
+					end;
+				return R;
+			end, function(h, o)
+				local x = r(o);
+				local R = function(R, m, p)
+						return N(h, { R, m, p }, o, x);
+					end;
+				return R;
+			end, function(N, R, m, p)
+				local Yu, M, du, RF, Ru, Ku, lu, b, Wu, z, NF, Qu, qu, Lu, j, fu, S, oF, Pu, u, w, vu, pF, ru, C, Gu, tu, Z, xu, Tu, su, Vu, e, Uu, l, eu, Cu, s, Zu, Su, zu, Hu, U, y, cu, r, uu, F, P, Ju, i, Nu, f, Iu, n, mF, E, k, Mu, c, bu, xF, X, Xu, ju, pu, Au, T, nu, D, Ou, G, A, ou, hF, I, mu, iu, q, Eu, Bu, gu, hu, Fu, t, a, yu, B, au, ku, wu, Du;
+				while N do
+					if N < 8705903 then
+						if N < 3533586 then
+							if N < 1776165 then
+								if 1129800 > N then
+									if 749626 > N then
+										if N > 650134 then
+											if 702120 > N then
+												j = o(-6086);
+												c = h[j];
+												j = o(-6108);
+												N = c[j];
+												j = H();
+												Y[j] = N;
+												c, N = o(-5962), o(-5941);
+												a = N;
+												N = h[c];
+												b = Q(16131150, { m[1], j });
+												z = { N(b) };
+												r, c = z[2], z[1];
+												b = c;
+												N, c = b and 13136755 or 10962686, b;
+											else
+												i = Y[f];
+												e, A = o(-6066), o(-6129);
+												e = i[e];
+												e = e(i, A);
+												N, T = e and 8357545 or 14024719, e;
+											end;
+										else
+											if N < 525179 then
+												j = R[1];
+												N = not j;
+												N = N and 10070278 or 16569789;
+											elseif N < 641191 then
+												b, c = o(-5960), o(-5962);
+												N = h[c];
+												r = a[b];
+												c = N(r, a);
+												N = 8264886;
+											else
+												N = Y[j];
+												f = o(-6193);
+												Z = h[f];
+												c, f = o(-6175), o(-6175);
+												z = Z[f];
+												Z = o(-5980);
+												b = z[Z];
+												N[c] = b;
+												N = 14234812;
+											end;
+										end;
+									else
+										if N < 967019 then
+											if 790371 > N then
+												r = o(-6182);
+												c = h[r];
+												r, j, a = o(-6084), R[1], R[2];
+												N = c[r];
+												r = o(-5968);
+												c = N(r);
+												r, N = c, o(-6174);
+												c = a;
+												r[N] = c;
+												N, c = o(-6064), j;
+												r[N] = c;
+												N, c = h[o(-6056)], { r };
+											elseif N < 860457 then
+												N = Y[m[1]];
+												b = o(-6038);
+												j = Y[m[2]];
+												r = h[b];
+												l, b = o(-6193), o(-6084);
+												a = r[b];
+												b = .6;
+												f = h[l];
+												l, T = o(-6116), o(-6193);
+												Z = f[l];
+												f = o(-6069);
+												z = Z[f];
+												l = h[T];
+												T = o(-6159);
+												f = l[T];
+												l = o(-6061);
+												Z = f[l];
+												c = o(-5970);
+												c = N[c];
+												r = a(b, z, Z);
+												b, z = o(-6087), 16;
+												a = { [b] = z };
+												c = c(N, j, r, a);
+												N = o(-5990);
+												N = c[N];
+												N = N(c);
+												N = Y[m[3]];
+												N = N and 10149576 or 14340353;
+											else
+												N = Y[m[1]];
+												c = N();
+												j = c;
+												c, N = o(-5979), o(-5993);
+												N = j[N];
+												N = N(j, c);
+												a = N;
+												N = a and 639729 or 8264886;
+											end;
+										else
+											if 1056115 > N then
+												Z, l = b(z, Z);
+												N = Z and 11524679 or 4956947;
+											else
+												N, c = h[o(-6090)], {};
+											end;
+										end;
+									end;
+								else
+									if N > 1521475 then
+										if 1614647 > N then
+											N, c = h[o(-5952)], {};
+										elseif N < 1665440 then
+											Z, l = o(-5956), o(-5944);
+											z = h[Z];
+											Z = o(-6105);
+											c = z[Z];
+											N, Z = h[o(-6156)], o(-5983);
+											f = h[l];
+											T = Y[j];
+											l = { f(T) };
+											z = c(Z, x(l));
+											c = { a, z };
+										elseif 1724877 > N then
+											l, N, T = nil, 3265470, nil;
+										else
+											c = o(-6107);
+											N = h[c];
+											c = { N() };
+											c, N = { x(c) }, h[o(-5957)];
+										end;
+									else
+										if N > 1321244 then
+											if 1395764 > N then
+												r = Y[j];
+												b = o(-6009);
+												N = r[b];
+												r = o(-6103);
+												r = N[r];
+												r = r(N);
+												N = 14743914;
+											else
+												hu, N = o(-5964), 16682066;
+												C = Y[m[7]];
+												B = C[hu];
+												C = o(-5998);
+												u = B[C];
+												q = u;
+											end;
+										else
+											if N < 1212916 then
+												Z = o(-6121);
+												z = h[Z];
+												Z = o(-6176);
+												N = z[Z];
+												f = Y[r];
+												Z = #f;
+												f = 1;
+												z = N(Z, f);
+												Z = H();
+												Y[Z] = z;
+												z = o(-5962);
+												f = g(12681320, {
+														m[2],
+														r,
+														b,
+														j,
+														Z,
+													});
+												N = h[z];
+												z = N(f);
+												T = Y[r];
+												l = #T;
+												T = 0;
+												f = l == T;
+												z, N = f, f and 10523680 or 3726262;
+											elseif 1260860 > N then
+												N = Y[m[1]];
+												c = o(-5970);
+												j = Y[m[2]];
+												l, b = o(-6193), o(-6038);
+												r = h[b];
+												c, b = N[c], o(-6084);
+												a = r[b];
+												b = .6;
+												f = h[l];
+												l = o(-6116);
+												Z = f[l];
+												f, T = o(-6006), o(-6193);
+												z = Z[f];
+												l = h[T];
+												T = o(-6159);
+												f = l[T];
+												l = o(-6061);
+												Z = f[l];
+												r = a(b, z, Z);
+												z, b = 1, o(-6137);
+												a = { [b] = z };
+												c = c(N, j, r, a);
+												N = o(-5990);
+												N = c[N];
+												N = N(c);
+												N, c = h[o(-6019)], {};
+											else
+												c, N = o(-6042), o(-6096);
+												N = a[N];
+												N = N(a, c);
+												c = o(-6032);
+												c = N[c];
+												c = c(N);
+												c = o(-6042);
+												N = a[c];
+												Y[e] = N;
+												N = 15794553;
+											end;
+										end;
+									end;
+								end;
+							else
+								if 2754550 > N then
+									if N < 2417934 then
+										if N > 2292345 then
+											if 2358536 > N then
+												b, z, a, r, j, T = R[4], o(-6182), R[2], R[3], R[1], o(-6193);
+												c = h[z];
+												z = o(-6084);
+												N = c[z];
+												z = o(-6046);
+												c = N(z);
+												z, N = c, o(-6021);
+												c = a;
+												z[N] = c;
+												c, N = r, o(-6124);
+												z[N] = c;
+												N, f = o(-6125), 0;
+												c = b or f;
+												z[N] = c;
+												c = o(-6074);
+												l = h[T];
+												Z, T = N, o(-6074);
+												f = l[T];
+												l = o(-6169);
+												Z = f[l];
+												z[c] = Z;
+												c, Z = o(-6064), j;
+												z[c] = Z;
+												c, N = { z }, h[o(-6179)];
+											else
+												z = o(-6201);
+												N = h[z];
+												T = Y[r];
+												i = { N(T) };
+												l, f, z, N = i[3], i[2], i[1], 11005900;
+											end;
+										else
+											if 1903648 > N then
+												r = H();
+												a = H();
+												N, b = 0, o(-6079);
+												j = H();
+												c = 0;
+												Y[j] = R[1];
+												Y[a] = N;
+												Y[r] = c;
+												c = Y[m[1]];
+												N = c[b];
+												c = o(-5940);
+												b = W(16341463, { a, r, j });
+												c = N[c];
+												c = c(N, b);
+												b = H();
+												f = Q(8517971, { b });
+												N = Q(8741916, {
+														m[2],
+														r,
+														j,
+														m[3],
+														m[4],
+													});
+												Y[b] = c;
+												c, Z, z = o(-6001), o(-6103), N;
+												N = { [c] = z, [Z] = f };
+												c = { N };
+												N = h[o(-6143)];
+											elseif 2112924 > N then
+												c, T = o(-6104), 1.05;
+												l[c] = T;
+												N = 16720670;
+											else
+												j, r, c, b, a = R, o(-6060), o(-6086), o(-6113), o(-5971);
+												N = h[c];
+												c = o(-6011);
+												c = N[c];
+												c = c(N, a);
+												a = c;
+												e = H();
+												c = o(-6086);
+												N = h[c];
+												Z, i, c = o(-6191), o(-6200), o(-6011);
+												c = N[c];
+												c = c(N, r);
+												r = H();
+												Y[r] = c;
+												z, c = o(-5965), o(-6086);
+												N = h[c];
+												c = o(-6011);
+												c = N[c];
+												c = c(N, b);
+												b = H();
+												Y[b] = c;
+												T, c = o(-6051), o(-6086);
+												N = h[c];
+												c = o(-6011);
+												c = N[c];
+												c = c(N, z);
+												f = o(-6141);
+												z = H();
+												Y[z] = c;
+												c = o(-6086);
+												N = h[c];
+												c, l = o(-6011), o(-5947);
+												c = N[c];
+												c = c(N, Z);
+												Z = H();
+												Y[Z] = c;
+												c = o(-6086);
+												N = h[c];
+												c = o(-6011);
+												c = N[c];
+												c = c(N, f);
+												f = H();
+												Y[f] = c;
+												c = o(-6086);
+												N = h[c];
+												c = o(-6011);
+												c = N[c];
+												c = c(N, l);
+												l = H();
+												Y[l] = c;
+												c = o(-6086);
+												N = h[c];
+												c = o(-6011);
+												c = N[c];
+												c = c(N, T);
+												T = H();
+												Y[T] = c;
+												c = o(-6086);
+												N = h[c];
+												c = o(-6011);
+												c = N[c];
+												c = c(N, i);
+												i = H();
+												Y[i] = c;
+												c = o(-6042);
+												N = a[c];
+												Y[e] = N;
+												c = Y[e];
+												N = not c;
+												N = N and 1284498 or 15794553;
+											end;
+										end;
+									else
+										if 2631356 > N then
+											if 2535342 > N then
+												j = o(-6049);
+												c = Y[m[1]];
+												N = c == j;
+												N = N and 4912004 or 12773434;
+											elseif 2607030 > N then
+												N = Y[m[2]];
+												c, Z, r = o(-5997), o(-6193), o(-6175);
+												a = h[r];
+												r = o(-6190);
+												j = a[r];
+												z = h[Z];
+												Z = o(-6175);
+												b = z[Z];
+												z = o(-6110);
+												r = b[z];
+												a = j(r);
+												N[c] = a;
+												N = 15490480;
+											else
+												N = 9220785;
+												c = Y[m[2]];
+												Y[m[1]] = c;
+											end;
+										else
+											if 2685867 > N then
+												F, C, U, M = 5, 95, G, o(-6121);
+												s = h[M];
+												M, P = o(-6167), .5;
+												c = s[M];
+												M = 2;
+												s = c(M, F);
+												F = o(-6182);
+												M = h[F];
+												F = o(-6084);
+												c = M[F];
+												B, F = o(-6121), o(-6170);
+												M = c(F);
+												q, hu, c = o(-6053), 100, o(-6189);
+												I = h[q];
+												q = o(-6084);
+												F = I[q];
+												q = .5;
+												I = F(q, P);
+												q = o(-5955);
+												M[c] = I;
+												I = h[q];
+												q, c = o(-6131), o(-6087);
+												F = I[q];
+												I = F(s, s);
+												q = o(-5955);
+												M[c] = I;
+												I = h[q];
+												c, q = o(-6120), o(-5958);
+												F = I[q];
+												u = h[B];
+												B = o(-6167);
+												P = u[B];
+												B = 5;
+												u = P(B, C);
+												P, C = 100, o(-6121);
+												q = u / P;
+												B = h[C];
+												C = o(-6167);
+												u = B[C];
+												C = 5;
+												B = u(C, hu);
+												u = 100;
+												P = B / u;
+												I = F(q, P);
+												P = N;
+												M[c] = I;
+												C, I, c = 3, N, o(-6071);
+												B = U % C;
+												C = 0;
+												u = B == C;
+												q, N = u, u and 1433538 or 16682066;
+											else
+												z = o(-5996);
+												b = r[z];
+												N, c = 4349142, b;
+											end;
+										end;
+									end;
+								else
+									if 3286042 > N then
+										if 2979798 > N then
+											if 2838250 > N then
+												T, X, e = l, o(-5960), o(-5962);
+												N = h[e];
+												A = i[X];
+												e = N(A, i);
+												N, T, i = 11005900, nil, nil;
+											elseif N < 2917684 then
+												N = 6428417;
+												b = Y[m[4]];
+												z = o(-6135);
+												r = b[z];
+												b = o(-6032);
+												b = r[b];
+												b = b(r);
+												c = b;
+											else
+												N = Y[m[2]];
+												r, b = o(-6144), o(-6112);
+												b = N[b];
+												c = { b(N, r) };
+												N, c = h[o(-6166)], { x(c) };
+											end;
+										else
+											if N < 3140427 then
+												l, f, N = 1080, o(-6053), 11290105;
+												Z = h[f];
+												f = o(-6084);
+												z = Z[f];
+												f = 1920;
+												Z = z(f, l);
+												c = Z;
+											else
+												Z, T = f(z, Z);
+												N = Z and 15282824 or 1188609;
+											end;
+										end;
+									else
+										if 3348678 > N then
+											N = Y[l];
+											i, T = 1, o(-6117);
+											N[T] = i;
+											N = 3401338;
+										elseif 3396040 > N then
+											r, Z = b(a, r);
+											N = r and 14278874 or 11768462;
+										elseif N < 3453031 then
+											i = o(-6077);
+											T = h[i];
+											e = Y[l];
+											i = T(e);
+											T = nil;
+											N = i ~= T;
+											N = N and 15326327 or 14930593;
+										else
+											A, e = o(-6014), o(-6066);
+											i = Y[f];
+											N, e = 15585944, i[e];
+											e = e(i, A);
+											T = e;
+										end;
+									end;
+								end;
+							end;
+						else
+							if N > 6073604 then
+								if N < 7897619 then
+									if N > 7165520 then
+										if N < 7611504 then
+											b = o(-6102);
+											N = Y[m[1]];
+											a = Y[m[2]];
+											r = o(-5999);
+											j = a[r];
+											f = o(-6199);
+											a = Y[m[3]];
+											Z = Y[m[2]];
+											z = Z[f];
+											c, r = o(-5970), { [b] = z };
+											c = N[c];
+											c = c(N, j, a, r);
+											N = o(-5990);
+											N = c[N];
+											N = N(c);
+											N = 1070991;
+										elseif N < 7765303 then
+											b = o(-6182);
+											c = h[b];
+											b, z = o(-6084), o(-5992);
+											N = c[b];
+											b = o(-6054);
+											c = N(b);
+											b = H();
+											Y[b] = c;
+											N = Y[b];
+											c = o(-6037);
+											N[c] = z;
+											N = Y[b];
+											z, c = 0, o(-6087);
+											N[c] = z;
+											c = o(-6064);
+											N = Y[b];
+											z = Y[m[2]];
+											N[c] = z;
+											z = o(-6063);
+											c = Y[m[3]];
+											N = c[z];
+											z = H();
+											f = N;
+											Y[z] = N;
+											l = Y[z];
+											Z, N = l, l and 14113038 or 4788049;
+										elseif 7833804 > N then
+											U, G = not w, G + D;
+											c = E >= G;
+											c = U and c;
+											U = E <= G;
+											U = w and U;
+											c = U or c;
+											U = 2647978;
+											N = c and U;
+											c = 16100205;
+											N = N or c;
+										else
+											f = o(-6193);
+											N = Y[j];
+											c = o(-6175);
+											Z = h[f];
+											f = o(-6175);
+											z = Z[f];
+											Z = o(-6015);
+											b = z[Z];
+											N[c] = b;
+											N = 14234812;
+										end;
+									else
+										if 6405309 > N then
+											if 6281452 > N then
+												f = o(-6193);
+												N = Y[j];
+												Z = h[f];
+												f, c = o(-6175), o(-6175);
+												z = Z[f];
+												Z = o(-6139);
+												b = z[Z];
+												N[c] = b;
+												N = 14234812;
+											elseif N < 6361345 then
+												Su, yu, nu = o(-5955), iu, o(-6182);
+												ku = h[nu];
+												nu, Eu = o(-6084), 1;
+												c = ku[nu];
+												Uu, nu = N, o(-6170);
+												ku = c(nu);
+												su = 1;
+												Gu = h[Su];
+												c, Su = o(-6087), o(-6084);
+												nu = Gu[Su];
+												Du = Y[m[12]];
+												wu = #Du;
+												Du = 0;
+												Su = Eu / wu;
+												Eu, wu = -6, 1;
+												Gu = nu(Su, Eu, wu, Du);
+												ku[c] = Gu;
+												Su = o(-5955);
+												Gu = h[Su];
+												Uu, c, wu, Su = 0, o(-6120), 1, o(-6084);
+												nu = Gu[Su];
+												Eu = yu - wu;
+												Du = Y[m[12]];
+												wu = #Du;
+												Su = Eu / wu;
+												Mu = yu > su;
+												su = 3;
+												Du, wu = Mu and su, N;
+												wu, Eu = 0, Du or Uu;
+												Du = 0;
+												Gu = nu(Su, Eu, wu, Du);
+												ku[c] = Gu;
+												Su = Y[m[7]];
+												Eu = o(-6133);
+												Gu = Su[Eu];
+												c, Su = o(-6071), o(-5986);
+												nu = Gu[Su];
+												wu, Eu = 0, o(-6089);
+												ku[c] = nu;
+												nu, c = 0, o(-6067);
+												ku[c] = nu;
+												nu, c = 11, o(-5948);
+												ku[c] = nu;
+												c, nu = o(-6064), lu;
+												ku[c] = nu;
+												c = Y[m[8]];
+												Su = h[Eu];
+												Eu = o(-6084);
+												Gu = Su[Eu];
+												N, Eu = 7914213, 1;
+												Su = { Gu(Eu, wu) };
+												wu = o(-5964);
+												nu = c(ku, x(Su));
+												c = Y[m[9]];
+												Eu = Y[m[7]];
+												Su = Eu[wu];
+												Eu = o(-6025);
+												Gu = Su[Eu];
+												Su, Eu, yu = 1, 1, nil;
+												nu = c(ku, Gu, Su, Eu);
+												Su, Eu = o(-6083), o(-6170);
+												Gu = h[Su];
+												Su = o(-6082);
+												c = Gu[Su];
+												wu = o(-6048);
+												Su = { [Eu] = ku, [wu] = nu };
+												Gu = c(Tu, Su);
+												ku, nu = nil, nil;
+											else
+												Z, l = b(z, Z);
+												N = Z and 3562448 or 12919122;
+											end;
+										else
+											if 6640236 > N then
+												r = H();
+												b = O(8669891, { r });
+												Y[r] = c;
+												c = o(-5962);
+												N = h[c];
+												c = N(b);
+												b = o(-6036);
+												c = h[b];
+												b = o(-6088);
+												N = c[b];
+												f = 2;
+												Z = Y[m[3]];
+												z = Z[f];
+												Z = o(-6154);
+												b = z[Z];
+												c = N(b);
+												b = o(-6001);
+												c = Y[a];
+												z = 50;
+												N = c[b];
+												b = 3;
+												c = N(b, z);
+												N = Y[m[5]];
+												b = L(10185901, { a });
+												c = N(b);
+												f, b = 3, o(-6036);
+												c = h[b];
+												b = o(-6088);
+												N = c[b];
+												Z = Y[m[3]];
+												z = Z[f];
+												Z = o(-6154);
+												b = z[Z];
+												c = N(b);
+												b = o(-6001);
+												c = Y[a];
+												N = c[b];
+												b = 4;
+												c = N(b);
+												b, f = o(-6036), 4;
+												c = h[b];
+												b = o(-6088);
+												N = c[b];
+												Z = Y[m[3]];
+												z = Z[f];
+												f, Z = 5, o(-6154);
+												b = z[Z];
+												c = N(b);
+												b = o(-6001);
+												c = Y[a];
+												N = c[b];
+												b = 5;
+												c = N(b);
+												b = o(-6036);
+												c = h[b];
+												b = o(-6088);
+												N = c[b];
+												r = d(r);
+												Z = Y[m[3]];
+												z = Z[f];
+												Z = o(-6154);
+												b = z[Z];
+												Z = o(-5984);
+												c = N(b);
+												z, b = o(-6086), o(-6103);
+												c = Y[a];
+												N = c[b];
+												c = N();
+												a = d(a);
+												N = Y[m[6]];
+												c = N(j);
+												c, f, j = o(-5949), o(-5936), nil;
+												N = h[c];
+												b = h[z];
+												f = b[f];
+												z = { f(b, Z) };
+												c = N(x(z));
+												N = c();
+												c, N = {}, h[o(-6188)];
+											else
+												l, N = o(-6037), 9127639;
+												f = r[l];
+												z = f;
+											end;
+										end;
+									end;
+								else
+									if N > 8311215 then
+										if N < 8437758 then
+											N = T and 15169726 or 15095710;
+										elseif 8577775 > N then
+											j = o(-6068);
+											c = Y[m[1]];
+											N = c[j];
+											N = N and 4253476 or 1609412;
+										elseif 8653735 > N then
+											j = o(-6054);
+											c = Y[m[1]];
+											N = c[j];
+											c = o(-5960);
+											c = N[c];
+											c = c(N);
+											N, c = h[o(-5959)], {};
+										else
+											c, a = o(-6112), 8;
+											N = Y[m[1]];
+											c, j = N[c], o(-6197);
+											c = c(N, j, a);
+											N, c = h[o(-6045)], {};
+										end;
+									else
+										if N < 8236124 then
+											if 7960538 > N then
+												yu, iu = not tu, Au + iu;
+												c = iu <= eu;
+												c = yu and c;
+												yu = iu >= eu;
+												yu = tu and yu;
+												c = yu or c;
+												yu = 6340490;
+												N = c and yu;
+												c = 15358542;
+												N = N or c;
+											elseif 8109092 > N then
+												j = 1;
+												c = Y[m[1]];
+												N = c + j;
+												Y[m[1]] = N;
+												c = Y[m[2]];
+												N = c and 5328620 or 16664141;
+											else
+												l = Y[m[16]];
+												T, N = o(-6178), 11249019;
+												f = l[T];
+												z = f;
+											end;
+										else
+											if N < 8262906 then
+												c, N = a, a and 4349142 or 2723757;
+											else
+												N = Y[m[2]];
+												c = o(-5993);
+												c, r = N[c], o(-5992);
+												c = c(N, r);
+												r = c;
+												N = r and 13211938 or 7744022;
+											end;
+										end;
+									end;
+								end;
+							else
+								if 4642305 > N then
+									if 3895563 > N then
+										if 3866546 > N then
+											if N < 3644355 then
+												f, c, X, e = Z, o(-6104), o(-6148), o(-6104);
+												i = l[e];
+												A = l[X];
+												e = A * j;
+												T = i - e;
+												i = o(-6104);
+												l[c] = T;
+												T = l[i];
+												i = -0.05;
+												c = T < i;
+												N = c and 1993721 or 16720670;
+											elseif N < 3791134 then
+												N = z and 5541998 or 2364510;
+											else
+												c = Y[m[1]];
+												j = o(-6118);
+												N = c == j;
+												N = N and 2599327 or 2471358;
+											end;
+										else
+											if 3879313 > N then
+												N = Y[m[1]];
+												c = N();
+												j = c;
+												N = Y[m[2]];
+												r = o(-6001);
+												c = N(j);
+												a = H();
+												Y[a] = c;
+												c = Y[a];
+												N = c[r];
+												r = 1;
+												c = N(r);
+												r = o(-6086);
+												c = h[r];
+												r = o(-6044);
+												r = c[r];
+												r = r(c);
+												N = not r;
+												N = N and 14149509 or 13566999;
+											else
+												j = H();
+												a = H();
+												Y[j] = R[1];
+												Y[a] = R[2];
+												r = Q(9992848, { a, j });
+												c = o(-5962);
+												N = h[c];
+												c = N(r);
+												r = c;
+												N = not r;
+												N = N and 11394786 or 16037630;
+											end;
+										end;
+									else
+										if N < 4301309 then
+											if N < 4070979 then
+												N = {};
+												j, c = N, o(-6040);
+												N = h[c];
+												b = Y[m[1]];
+												z = { N(b) };
+												r, a, N, c = z[3], z[2], 3390742, z[1];
+												b = c;
+											elseif N < 4242924 then
+												j, r, a, z, Z, b = R[1], R[3], R[2], R[5], o(-6182), R[4];
+												c = h[Z];
+												Z = o(-6084);
+												N = c[Z];
+												t, T, i, Z = 0, .5, 0, o(-6170);
+												c = N(Z);
+												Z, l, N = c, o(-6053), o(-6189);
+												f = h[l];
+												l = o(-6084);
+												c = f[l];
+												l = .5;
+												f = c(l, T);
+												Z[N] = f;
+												l, T = o(-5955), .5;
+												f = h[l];
+												N, l = o(-6120), o(-5958);
+												c = f[l];
+												l = .5;
+												f = c(l, T);
+												l = o(-5955);
+												Z[N] = f;
+												N = o(-6087);
+												f = h[l];
+												l = o(-6131);
+												c = f[l];
+												f = c(a, a);
+												Z[N] = f;
+												N, T, c = o(-6117), o(-6089), 1;
+												Z[N] = c;
+												c, N = z, o(-5948);
+												Z[N] = c;
+												X, c, N = o(-6173), j, o(-6064);
+												Z[N] = c;
+												N = Y[m[1]];
+												l = h[T];
+												T = o(-6084);
+												f = l[T];
+												T = 1;
+												l = { f(T, i) };
+												c = N(Z, x(l));
+												f, k, l = .1, .1, o(-6182);
+												N = Y[m[2]];
+												c = N(Z, b, r, f);
+												f = c;
+												c = h[l];
+												l = o(-6084);
+												N = c[l];
+												l = o(-5995);
+												c = N(l);
+												l, N, i = c, o(-6125), o(-6062);
+												T = h[i];
+												i = o(-6084);
+												c = T[i];
+												A = h[X];
+												X = o(-6084);
+												e = A[X];
+												X = 0;
+												A = e(X, t);
+												t = o(-6173);
+												X = h[t];
+												t, n = o(-6084), 1;
+												e = X[t];
+												t = .25;
+												X = e(t, k);
+												k = o(-6173);
+												t = h[k];
+												k = o(-6084);
+												e = t[k];
+												k = .55;
+												t = e(k, n);
+												n = o(-6173);
+												k = h[n];
+												n, y = o(-6084), 1;
+												e = k[n];
+												n = 1;
+												k = { e(n, y) };
+												i = {
+														A,
+														X,
+														t,
+														x(k),
+													};
+												T = c(i);
+												c = f;
+												l[N] = T;
+												N = o(-6064);
+												l[N] = c;
+												N, c = h[o(-6073)], { Z, f, l };
+											else
+												c = o(-6103);
+												N = Y[m[1]];
+												c = N[c];
+												c = c(N);
+												N = 1609412;
+											end;
+										else
+											if N < 4422851 then
+												Y[m[2]] = c;
+												z, Z = o(-6181), o(-6058);
+												b = Y[m[3]];
+												N = b[z];
+												z = r[Z];
+												b = o(-6151);
+												N[b] = z;
+												b = Y[m[3]];
+												z = o(-6076);
+												N = b[z];
+												T, Z, b = o(-6158), o(-5939), o(-6151);
+												z = r[Z];
+												N[b] = z;
+												b = o(-6201);
+												N = h[b];
+												l = Y[m[3]];
+												f = l[T];
+												l = { N(f) };
+												Z, z, b, N = l[3], l[2], l[1], 1041240;
+											else
+												A = o(-5972);
+												i = Y[f];
+												e = o(-6066);
+												e = i[e];
+												e = e(i, A);
+												N, T = e and 15585944 or 3504724, e;
+											end;
+										end;
+									end;
+								else
+									if N > 5154345 then
+										if 5252228 > N then
+											Z = o(-6118);
+											z = Y[a];
+											b = z == Z;
+											c, N = b, 10487222;
+										elseif 5435309 > N then
+											c = Y[m[2]];
+											N, b = 16664141, o(-6121);
+											r = h[b];
+											b = o(-6092);
+											a = r[b];
+											z = Y[m[1]];
+											Z = Y[m[3]];
+											b = z / Z;
+											z, Z = 0, 1;
+											r = { a(b, z, Z) };
+											j = c(x(r));
+										elseif 5733396 > N then
+											f = 1;
+											N = Y[j];
+											z = N(f);
+											N = 2364510;
+										else
+											N, c = h[o(-5967)], { j };
+										end;
+									else
+										if N > 4981365 then
+											if N < 5069319 then
+												i = O(11511025, { m[4], l, m[5] });
+												T = o(-5962);
+												N = h[T];
+												T = N(i);
+												N = 10568785;
+											else
+												N = r and 1357990 or 14743914;
+											end;
+										else
+											if 4850026 > N then
+												N = f;
+												f = 70;
+												c = Z or f;
+												Z = H();
+												Y[Z] = c;
+												l = g(828116, {
+														m[4],
+														b,
+														z,
+														Z,
+													});
+												t, f = o(-6193), o(-5962);
+												c = h[f];
+												f = c(l);
+												c = Y[m[5]];
+												U = o(-6027);
+												f = c();
+												c = Y[m[6]];
+												F, e = 9, o(-6182);
+												i = { c() };
+												l, T = i[1], i[2];
+												s = 7;
+												E = o(-6185);
+												i = h[e];
+												e = o(-6084);
+												c = i[e];
+												e = o(-5985);
+												i = c(e);
+												c, y, e = o(-6037), 62, o(-5979);
+												i[c] = e;
+												X = h[t];
+												c, t = o(-6026), o(-6026);
+												A = X[t];
+												M, I, X = 5, 4, o(-6161);
+												e = A[X];
+												i[c] = e;
+												c, e, k = o(-6114), 999999, 1;
+												i[c] = e;
+												c, e = o(-6078), 5428411 < 13463176;
+												i[c] = e;
+												e, A, c = 6068140 <= 4429982, o(-6182), o(-6002);
+												i[c] = e;
+												c, e = o(-6064), j;
+												i[c] = e;
+												e = h[A];
+												A = o(-6084);
+												c = e[A];
+												A = o(-6170);
+												e = c(A);
+												c, t = o(-6087), o(-5955);
+												X = h[t];
+												t = o(-5958);
+												A = X[t];
+												t = 1;
+												X = A(t, k);
+												k = o(-6133);
+												e[c] = X;
+												c = o(-6071);
+												t = Y[m[7]];
+												X = t[k];
+												t = o(-6093);
+												A = X[t];
+												e[c] = A;
+												c, X, A = o(-6117), o(-6182), .02;
+												e[c] = A;
+												c, A = o(-6067), 0;
+												e[c] = A;
+												c, A = o(-6111), 967098 <= 2590391;
+												e[c] = A;
+												A, c = 1, o(-5948);
+												e[c] = A;
+												c, A = o(-6064), i;
+												e[c] = A;
+												A = h[X];
+												X = o(-6084);
+												c = A[X];
+												X, n = o(-6129), 1.15;
+												A = c(X);
+												k, c = o(-5955), o(-6087);
+												t = h[k];
+												k = o(-5958);
+												X = t[k];
+												k = 1.15;
+												t = X(k, n);
+												A[c] = t;
+												k = o(-5955);
+												t = h[k];
+												k, n = o(-5958), -0.075;
+												X = t[k];
+												k = -0.075;
+												t = X(k, n);
+												X, c = 1, o(-6120);
+												A[c] = t;
+												c, n = o(-6117), 112;
+												A[c] = X;
+												c, t, k = o(-6031), o(-6177), o(-6027);
+												X = f[t];
+												A[c] = X;
+												c = o(-6007);
+												t = h[k];
+												k = o(-6195);
+												X = t[k];
+												k = 150;
+												t = X(k, n, y);
+												y, n = 1, o(-6193);
+												A[c] = t;
+												c, X = o(-6013), .45;
+												A[c] = X;
+												c = o(-6050);
+												k = h[n];
+												n = o(-6050);
+												t = k[n];
+												k = o(-6183);
+												X = t[k];
+												A[c] = X;
+												X, c, t = 1, o(-5948), o(-6182);
+												A[c] = X;
+												X, c = e, o(-6064);
+												A[c] = X;
+												X = h[t];
+												n, t = o(-5955), o(-6084);
+												c = X[t];
+												t = o(-6170);
+												X = c(t);
+												c = o(-6087);
+												k = h[n];
+												n = o(-5958);
+												t = k[n];
+												n = 1;
+												k = t(n, y);
+												t = 1;
+												X[c] = k;
+												c = o(-6117);
+												X[c] = t;
+												c, t = o(-6067), 0;
+												X[c] = t;
+												t, k, c = 2, o(-6182), o(-5948);
+												X[c] = t;
+												y, t, c = o(-6039), e, o(-6064);
+												X[c] = t;
+												t = h[k];
+												k = o(-6084);
+												c = t[k];
+												k = o(-5995);
+												t = c(k, X);
+												n = h[y];
+												c, y = o(-6021), o(-6084);
+												k = n[y];
+												G = h[E];
+												E = o(-6084);
+												S = G[E];
+												E = 0;
+												w = h[U];
+												U = o(-6195);
+												D = w[U];
+												U = 10;
+												w = { D(U, s, M) };
+												D, M = o(-6185), 14;
+												G = S(E, x(w));
+												E = h[D];
+												s, D = o(-6027), o(-6084);
+												S = E[D];
+												D = .5;
+												U = h[s];
+												s = o(-6195);
+												w = U[s];
+												s = 20;
+												U = { w(s, M, F) };
+												w = o(-6185);
+												E = S(D, x(U));
+												D = h[w];
+												w = o(-6084);
+												S = D[w];
+												w, M = 1, o(-6027);
+												s = h[M];
+												F, M = 6, o(-6195);
+												U = s[M];
+												M = 8;
+												s = { U(M, F, I) };
+												D = { S(w, x(s)) };
+												y = { G, E, x(D) };
+												n = k(y);
+												t[c] = n;
+												w, c, y = .4, o(-6125), o(-6062);
+												n = h[y];
+												y, E = o(-6084), o(-6173);
+												k = n[y];
+												U = .05;
+												G = h[E];
+												D, E = .1, o(-6084);
+												S = G[E];
+												E = 0;
+												G = S(E, D);
+												D = o(-6173);
+												E = h[D];
+												D = o(-6084);
+												S = E[D];
+												D = .5;
+												E = S(D, w);
+												w = o(-6173);
+												D = h[w];
+												w = o(-6084);
+												S = D[w];
+												w = 1;
+												D = { S(w, U) };
+												y = { G, E, x(D) };
+												n = k(y);
+												t[c] = n;
+												n = o(-6182);
+												k = h[n];
+												n = o(-6084);
+												c = k[n];
+												n, G = o(-6170), .5;
+												k = c(n);
+												S = o(-6053);
+												y = h[S];
+												S = o(-6084);
+												n = y[S];
+												c, S = o(-6189), .5;
+												y = n(S, G);
+												k[c] = y;
+												c, S = o(-6087), o(-5955);
+												y = h[S];
+												S = o(-6131);
+												n = y[S];
+												G, S = 560, 560;
+												y = n(S, G);
+												k[c] = y;
+												S, c, G = o(-5955), o(-6120), .18;
+												y = h[S];
+												S = o(-5958);
+												n = y[S];
+												S = .12;
+												y = n(S, G);
+												k[c] = y;
+												S = Y[m[7]];
+												G = o(-5964);
+												y = S[G];
+												S = o(-6180);
+												n = y[S];
+												c = o(-6071);
+												k[c] = n;
+												c, n = o(-6117), .8;
+												k[c] = n;
+												G, n, c = o(-6089), 0, o(-6067);
+												k[c] = n;
+												c, n = o(-5948), 2;
+												k[c] = n;
+												n, c = e, o(-6064);
+												k[c] = n;
+												c = Y[m[8]];
+												S = h[G];
+												E, G = 0, o(-6084);
+												y = S[G];
+												G = 1;
+												S = { y(G, E) };
+												G, y = o(-6053), o(-6182);
+												n = c(k, x(S));
+												E = .5;
+												n = h[y];
+												y = o(-6084);
+												c = n[y];
+												y = o(-6170);
+												n = c(y);
+												S = h[G];
+												G, c, N = o(-6084), o(-6189), 7786584;
+												y = S[G];
+												G = .5;
+												S = y(G, E);
+												E = 480;
+												n[c] = S;
+												c, G = o(-6087), o(-5955);
+												S = h[G];
+												G = o(-6131);
+												y = S[G];
+												G = 480;
+												S = y(G, E);
+												D, E = 0, .85;
+												n[c] = S;
+												G, c = o(-5955), o(-6120);
+												S = h[G];
+												G = o(-5958);
+												y = S[G];
+												G = .9;
+												S = y(G, E);
+												n[c] = S;
+												G = Y[m[7]];
+												E = o(-5964);
+												S = G[E];
+												c, G = o(-6071), o(-5961);
+												y = S[G];
+												n[c] = y;
+												c, E, y = o(-6117), o(-6089), .82;
+												n[c] = y;
+												y, c = 0, o(-6067);
+												n[c] = y;
+												y, c = 2, o(-5948);
+												n[c] = y;
+												c, y = o(-6064), e;
+												n[c] = y;
+												c = Y[m[8]];
+												G = h[E];
+												E = o(-6084);
+												S = G[E];
+												E = 1;
+												G = { S(E, D) };
+												y = c(n, x(G));
+												S = o(-6182);
+												y = h[S];
+												S = o(-6084);
+												c = y[S];
+												E, S = o(-5955), o(-6170);
+												y = c(S);
+												c, D = o(-6087), 1;
+												G = h[E];
+												E = o(-5958);
+												S = G[E];
+												E = 1;
+												G = S(E, D);
+												y[c] = G;
+												c, S = o(-6117), 1;
+												y[c] = S;
+												c, S, G = o(-5948), 3, 38;
+												y[c] = S;
+												c, S = o(-6064), e;
+												y[c] = S;
+												c, E = {}, G;
+												S = H();
+												Y[S] = c;
+												G, c = 1, 1;
+												D = G;
+												G = 0;
+												w = G > D;
+												G = c - D;
+											elseif N < 4934475 then
+												Z = o(-6193);
+												N = Y[m[2]];
+												r, c = o(-6175), o(-5997);
+												a = h[r];
+												r = o(-6190);
+												j = a[r];
+												z = h[Z];
+												Z = o(-6175);
+												b = z[Z];
+												z = o(-6041);
+												r = b[z];
+												a = j(r);
+												N[c] = a;
+												N = 15490480;
+											else
+												c, a = {}, nil;
+												z = Q(11991882, { m[4], m[3], m[2] });
+												b = o(-5962);
+												N = h[b];
+												b = N(z);
+												j, N, r = nil, h[o(-5975)], nil;
+											end;
+										end;
+									end;
+								end;
+							end;
+						end;
+					else
+						if 13375528 > N then
+							if 11103063 > N then
+								if N < 10200399 then
+									if N > 10031563 then
+										if 10171879 > N then
+											if N < 10109927 then
+												N = o(-5946);
+												c = { N };
+												N = h[o(-6155)];
+											elseif 10159545 > N then
+												N = Y[m[1]];
+												j = Y[m[3]];
+												b, l = o(-6038), o(-6193);
+												r = h[b];
+												c, b = o(-5970), o(-6084);
+												a = r[b];
+												b = .7;
+												f = h[l];
+												l = o(-6116);
+												Z = f[l];
+												f = o(-6069);
+												z = Z[f];
+												T = o(-6193);
+												l = h[T];
+												c, T = N[c], o(-6159);
+												f = l[T];
+												l = o(-6061);
+												Z = f[l];
+												T = 4;
+												r = a(b, z, Z);
+												b, f = o(-6102), o(-6121);
+												Z = h[f];
+												f = o(-6092);
+												z = Z[f];
+												l = Y[m[4]];
+												f = l - T;
+												l, T = 45, 110;
+												Z = z(f, l, T);
+												a = { [b] = Z };
+												c = c(N, j, r, a);
+												N = o(-5990);
+												N = c[N];
+												N = N(c);
+												N = 14340353;
+											else
+												N = Y[l];
+												i, T = 1, o(-6117);
+												N[T] = i;
+												N = Y[l];
+												i, T = 1, o(-6043);
+												N[T] = i;
+												N = 3401338;
+											end;
+										else
+											if N < 10180072 then
+												c = o(-5962);
+												a = Q(10290583, { m[1] });
+												N = h[c];
+												r = { N(a) };
+												j, c = r[2], r[1];
+												a = c;
+												c = a;
+												N = a and 16149434 or 15083408;
+											else
+												c = Y[m[1]];
+												j, a, Z, l = R[1], o(-6001), 50, 20;
+												N = c[a];
+												a, z = 3, o(-6121);
+												b = h[z];
+												z = o(-6033);
+												r = b[z];
+												f = j * l;
+												z = Z + f;
+												b = { r(z) };
+												c = N(a, x(b));
+												N, c, j = h[o(-6028)], {}, nil;
+											end;
+										end;
+									else
+										if 9513365 > N then
+											if 8934777 > N then
+												c = Y[m[1]];
+												j = R[1];
+												N = c[j];
+												r, a = N, R[2];
+												N = not r;
+												N = N and 13656127 or 8260927;
+											elseif N < 9174212 then
+												c, N = z, Z;
+												N = 10962686;
+											else
+												c, b = {}, o(-6150);
+												r = Y[m[3]];
+												T, Z = o(-6121), o(-5956);
+												a = r[b];
+												r, j, N, e = o(-6151), nil, h[o(-6052)], .5;
+												z = h[Z];
+												Z = o(-6105);
+												b = z[Z];
+												l = h[T];
+												T = o(-6033);
+												f = l[T];
+												Z = o(-6153);
+												i = Y[m[1]];
+												T = i + e;
+												l = { f(T) };
+												z = b(Z, x(l));
+												a[r] = z;
+											end;
+										else
+											if 9899396 > N then
+												N = Y[m[1]];
+												c = { N };
+												N = h[o(-6010)];
+											else
+												c = Y[m[1]];
+												j = o(-5953);
+												N = c == j;
+												N = N and 10214897 or 3856006;
+											end;
+										end;
+									end;
+								else
+									if 10591069 > N then
+										if 10505451 > N then
+											if 10252740 > N then
+												N = Y[m[2]];
+												c, r = o(-5997), o(-6175);
+												a = h[r];
+												Z, r = o(-6193), o(-6190);
+												j = a[r];
+												z = h[Z];
+												Z = o(-6175);
+												b = z[Z];
+												z = o(-5989);
+												r = b[z];
+												a = j(r);
+												N[c] = a;
+												N = 15490480;
+											elseif N < 10388902 then
+												j, r = o(-6098), o(-6107);
+												c = h[j];
+												a = h[r];
+												j = c(a);
+												c = o(-5991);
+												N = j == c;
+												N = N and 1738756 or 9805945;
+											else
+												N = c and 7881025 or 13538331;
+											end;
+										else
+											if N < 10546232 then
+												f = Y[j];
+												z, N = f, 3726262;
+											else
+												N, f = 1041240, nil;
+												l = d(l);
+											end;
+										end;
+									else
+										if N < 10661638 then
+											j = H();
+											Y[j] = R[1];
+											b, z, r = o(-6138), o(-5963), o(-6017);
+											a = Y[m[1]];
+											c = a[r];
+											Z = o(-6177);
+											r = Y[m[1]];
+											a = r[b];
+											b = Y[m[1]];
+											r = b[z];
+											z = Y[m[1]];
+											b = z[Z];
+											N = {
+													c,
+													a,
+													r,
+													b,
+												};
+											a = N;
+											r = H();
+											N, c = {}, 0;
+											b = H();
+											Y[r] = N;
+											Y[b] = c;
+											c = o(-6201);
+											N = h[c];
+											f = { N(a) };
+											c, Z, N, z = f[1], f[3], 3265470, f[2];
+											f = c;
+										elseif N < 10836305 then
+											b, Z = o(-6036), o(-6009);
+											r = h[b];
+											b = o(-6088);
+											N = r[b];
+											b = .9;
+											r = N(b);
+											z = Y[j];
+											b = z[Z];
+											N, r = b and 14828593 or 5132854, b;
+										elseif 10984293 > N then
+											N = c and 15461256 or 1619882;
+										else
+											l, i = z(f, l);
+											N = l and 2785343 or 12204930;
+										end;
+									end;
+								end;
+							else
+								if N < 11803789 then
+									if N < 11458427 then
+										if N > 11342445 then
+											if N < 11400307 then
+												z = Y[a];
+												Z = o(-5953);
+												b = z == Z;
+												N, c = b and 10487222 or 5175837, b;
+											else
+												B = o(-5964);
+												u = Y[m[7]];
+												P = u[B];
+												N, u = 15989748, o(-6180);
+												q = P[u];
+												F = q;
+											end;
+										else
+											if 11224622 > N then
+												c = Y[m[1]];
+												j, a, Z = R[1], o(-6080), 220;
+												N = c + j;
+												Y[m[1]] = N;
+												f = 160;
+												c = Y[m[2]];
+												z = Y[m[1]];
+												e = o(-6121);
+												b = z * Z;
+												z = 360;
+												r = b % z;
+												c[a] = r;
+												a = o(-6080);
+												c = Y[m[3]];
+												i = 2;
+												Z = Y[m[1]];
+												z = Z * f;
+												b = -z;
+												t, Z, z = 2.5, 30, 360;
+												r = b % z;
+												c[a] = r;
+												a = o(-6080);
+												c = Y[m[4]];
+												z = Y[m[1]];
+												b = z * Z;
+												z = 360;
+												r = b % z;
+												l = o(-6121);
+												c[a] = r;
+												a, b = o(-6125), .28;
+												c = Y[m[5]];
+												f = h[l];
+												X, l = 3.2, o(-6126);
+												Z = f[l];
+												T = Y[m[1]];
+												l = T * i;
+												f = Z(l);
+												Z = .14;
+												z = f * Z;
+												r = b + z;
+												c[a] = r;
+												c = Y[m[6]];
+												a, z, Z = o(-6120), o(-5955), 0;
+												b = h[z];
+												z, f = o(-6084), .5;
+												r = b[z];
+												i = h[e];
+												e = o(-6126);
+												T = i[e];
+												A = Y[m[1]];
+												z = .5;
+												e = A * X;
+												i = T(e);
+												T = 2.5;
+												l = i * T;
+												b = r(z, Z, f, l);
+												i = 4;
+												c[a] = b;
+												c = Y[m[7]];
+												b, l, e, a = .2, o(-6121), 10, o(-6125);
+												f = h[l];
+												l = o(-6126);
+												Z = f[l];
+												T = Y[m[1]];
+												l = T * i;
+												f = Z(l);
+												Z = .1;
+												z = f * Z;
+												i = .5;
+												r = b + z;
+												b = 1.6;
+												c[a] = r;
+												r = Y[m[1]];
+												a = r % b;
+												Z, T, r = o(-5955), .5, 1.6;
+												c = a / r;
+												a = c;
+												c = Y[m[8]];
+												z = h[Z];
+												Z, f, r = o(-5958), 1, o(-6087);
+												b = z[Z];
+												l = a * T;
+												Z = f + l;
+												T = a * i;
+												l = 1;
+												f = l + T;
+												z = b(Z, f);
+												c[r] = z;
+												z = .25;
+												c = Y[m[9]];
+												r, f = o(-6125), .75;
+												Z = a * f;
+												b = z + Z;
+												T = o(-6121);
+												c[r] = b;
+												z = 3;
+												c = Y[m[10]];
+												r, X = o(-6124), 2.5;
+												l = h[T];
+												T = o(-6126);
+												f = l[T];
+												i = Y[m[1]];
+												T = i * e;
+												l = f(T);
+												f = 1.2;
+												Z = l * f;
+												b = z + Z;
+												c[r] = b;
+												r = o(-6120);
+												c = Y[m[11]];
+												Z, f = o(-5955), -0.4;
+												z = h[Z];
+												Z, e = o(-6084), .6;
+												b = z[Z];
+												i = Y[m[1]];
+												T = i * e;
+												i = 1.4;
+												l = T % i;
+												T = 0;
+												Z = f + l;
+												l, e, f = 0, .25, 0;
+												z = b(Z, f, l, T);
+												c[r] = z;
+												Z, f = o(-5955), -0.6;
+												c = Y[m[12]];
+												z = h[Z];
+												Z = o(-5958);
+												b = z[Z];
+												r = o(-6120);
+												i = Y[m[1]];
+												T = i * e;
+												e, i = o(-6121), 1.8;
+												l = T % i;
+												Z = f + l;
+												f = 0;
+												z = b(Z, f);
+												Z = o(-5955);
+												c[r] = z;
+												c = Y[m[13]];
+												z = h[Z];
+												Z = o(-5958);
+												b = z[Z];
+												i = h[e];
+												e, f, r = o(-6126), 1, o(-6087);
+												T = i[e];
+												A = Y[m[1]];
+												e = A * X;
+												i = T(e);
+												A, T = o(-6121), .04;
+												l = i * T;
+												Z = f + l;
+												l = 1;
+												e = h[A];
+												A = o(-6126);
+												i = e[A];
+												X = Y[m[1]];
+												A = X * t;
+												e = i(A);
+												i = .04;
+												T = e * i;
+												f = l + T;
+												z = b(Z, f);
+												c[r] = z;
+												f, b, Z = 1, o(-6121), o(-6121);
+												r = h[b];
+												b = o(-6092);
+												c = r[b];
+												z = h[Z];
+												Z = o(-6033);
+												b = z[Z];
+												i = o(-6121);
+												T = h[i];
+												i = o(-6176);
+												l = T[i];
+												i = .001;
+												T = l(j, i);
+												Z = f / T;
+												z = b(Z);
+												b, Z, f = 1, 999, o(-5956);
+												r = c(z, b, Z);
+												c = Y[m[14]];
+												b = o(-6151);
+												Z = h[f];
+												N, f = 6382201, o(-6105);
+												z = Z[f];
+												f = o(-6168);
+												Z = z(f, r);
+												c[b] = Z;
+												b = o(-6201);
+												c = h[b];
+												f = Y[m[15]];
+												l = { c(f) };
+												z, b, Z = l[2], l[1], l[3];
+											elseif N < 11269562 then
+												N = Z;
+												N, c = z and 11290105 or 3015385, z;
+											else
+												N, A = b, o(-6121);
+												b, i, n, z = c, o(-5954), 16, o(-5942);
+												c = Y[m[17]];
+												f, z = o(-6121), c[z];
+												z = z(c);
+												X = o(-5954);
+												Z = h[f];
+												f, S = o(-6092), 10;
+												c = Z[f];
+												T = z[i];
+												e = h[A];
+												A = o(-6176);
+												i = e[A];
+												A = b[X];
+												X = 1;
+												e = i(A, X);
+												l = T / e;
+												T = .5;
+												f = l - T;
+												T, l, t, e = .5, -0.5, o(-6145), o(-6145);
+												Z = c(f, l, T);
+												l = o(-6121);
+												f = h[l];
+												l = o(-6092);
+												c = f[l];
+												a = nil;
+												i = z[e];
+												X = o(-6121);
+												A = h[X];
+												X = o(-6176);
+												e = A[X];
+												X = b[t];
+												t = 1;
+												A = e(X, t);
+												T = i / A;
+												i = .5;
+												l = T - i;
+												e, T, i = o(-6120), -0.5, .5;
+												f = c(l, T, i);
+												c = Y[m[18]];
+												i = Y[m[18]];
+												X = o(-5955);
+												T = i[e];
+												r, l, z = nil, o(-6120), nil;
+												A = h[X];
+												X = o(-6084);
+												e = A[X];
+												X = .5;
+												k = -Z;
+												t = k * n;
+												y = -f;
+												n = y * S;
+												k, b = .5, nil;
+												A = e(X, t, k, n);
+												i, k, t, Z, n = o(-6198), 8, o(-6121), nil, 1;
+												X = h[t];
+												t, f, N = o(-6092), nil, h[o(-5943)];
+												e = X[t];
+												t = j * k;
+												i, j, k = T[i], nil, 0;
+												X = { e(t, k, n) };
+												i = i(T, A, x(X));
+												c[l] = i;
+												c = {};
+											end;
+										end;
+									else
+										if 11517852 > N then
+											N = Y[m[1]];
+											b, r = o(-6038), o(-6170);
+											a = Y[m[2]];
+											j = a[r];
+											r = h[b];
+											b, l = o(-6084), o(-6193);
+											a = r[b];
+											T = o(-6193);
+											f = h[l];
+											b, l = .4, o(-6116);
+											Z = f[l];
+											f = o(-6069);
+											z = Z[f];
+											l = h[T];
+											T = o(-6159);
+											f = l[T];
+											l = o(-6061);
+											Z = f[l];
+											r = a(b, z, Z);
+											c, b = o(-5970), o(-6071);
+											f = Y[m[3]];
+											l = o(-5964);
+											Z = f[l];
+											f = o(-6180);
+											z = Z[f];
+											l, c, a = o(-6193), N[c], { [b] = z };
+											b = o(-6038);
+											c = c(N, j, r, a);
+											N = o(-5990);
+											N, r = c[N], o(-6048);
+											N = N(c);
+											N = Y[m[1]];
+											a = Y[m[2]];
+											T = o(-6193);
+											j = a[r];
+											r = h[b];
+											b = o(-6084);
+											a = r[b];
+											b = .4;
+											f = h[l];
+											l = o(-6116);
+											Z = f[l];
+											f = o(-6069);
+											z = Z[f];
+											l = h[T];
+											T = o(-6159);
+											f = l[T];
+											l = o(-6061);
+											Z = f[l];
+											c = o(-5970);
+											r = a(b, z, Z);
+											b, z, c = o(-6125), .15, N[c];
+											a = { [b] = z };
+											c = c(N, j, r, a);
+											N = o(-5990);
+											N = c[N];
+											N = N(c);
+											c, N = {}, h[o(-5981)];
+										elseif N < 11629020 then
+											N = H();
+											Y[N] = l;
+											f, l = Z, N;
+											N = f <= j;
+											N = N and 5005784 or 10568785;
+										elseif N < 11750912 then
+											c = o(-5970);
+											N = Y[m[1]];
+											j = Y[m[2]];
+											a = Y[m[3]];
+											c = N[c];
+											r = Y[m[4]];
+											c = c(N, j, a, r);
+											N = o(-5990);
+											N = c[N];
+											N = N(c);
+											N, c = h[o(-6072)], {};
+										else
+											N, c = h[o(-6149)], { j };
+										end;
+									end;
+								else
+									if N < 12846278 then
+										if N > 12443125 then
+											if N < 12727377 then
+												c = o(-6000);
+												N = Y[m[1]];
+												c = N[c];
+												j = Y[m[2]];
+												a = J(8006863, { m[3], m[4], m[5] });
+												c = c(N, j, a);
+												N, c = h[o(-6147)], {};
+											else
+												r = o(-6175);
+												N = Y[m[2]];
+												Z = o(-6193);
+												a = h[r];
+												c, r = o(-5997), o(-6190);
+												j = a[r];
+												z = h[Z];
+												Z = o(-6175);
+												b = z[Z];
+												z = o(-6081);
+												r = b[z];
+												a = j(r);
+												N[c] = a;
+												N = 15490480;
+											end;
+										else
+											if 11915499 > N then
+												c = Y[m[1]];
+												j = o(-5985);
+												N = c[j];
+												c = o(-5960);
+												c = N[c];
+												c = c(N);
+												c, N = {}, h[o(-6157)];
+											elseif N < 12098406 then
+												N = Y[m[1]];
+												l, r, b = o(-6193), o(-5966), o(-6038);
+												a = Y[m[2]];
+												j = a[r];
+												r = h[b];
+												b = o(-6084);
+												a = r[b];
+												e = 100;
+												f = h[l];
+												T, l = o(-6193), o(-6116);
+												Z = f[l];
+												b, f = .9, o(-6069);
+												z = Z[f];
+												l = h[T];
+												T = o(-6159);
+												f = l[T];
+												c, l = o(-5970), o(-6061);
+												Z = f[l];
+												r = a(b, z, Z);
+												b, f = o(-6087), o(-5955);
+												Z = h[f];
+												f, c, T = o(-5958), N[c], o(-6121);
+												z = Z[f];
+												l = h[T];
+												T = o(-6092);
+												f = l[T];
+												i = Y[m[3]];
+												T = i / e;
+												i, e = 0, 1;
+												l = f(T, i, e);
+												f = 1;
+												Z = z(l, f);
+												a = { [b] = Z };
+												c = c(N, j, r, a);
+												N = o(-5990);
+												N = c[N];
+												N = N(c);
+												N, c = h[o(-6057)], {};
+											else
+												b = d(b);
+												a, N = nil, h[o(-6047)];
+												r = d(r);
+												j = d(j);
+												c = {};
+												Z = d(Z);
+											end;
+										end;
+									else
+										if N < 13027938 then
+											f = Y[m[16]];
+											z, Z, b = f, N, N;
+											N = f and 8211321 or 11249019;
+										elseif 13174346 > N then
+											z, Z = r, N;
+											N = r and 6852055 or 9127639;
+										elseif N < 13258281 then
+											c = o(-5962);
+											N = h[c];
+											z = o(-5960);
+											b = r[z];
+											c = N(b, r);
+											N = 7744022;
+										else
+											e = o(-6182);
+											i = h[e];
+											e = o(-6084);
+											N = i[e];
+											e = o(-6035);
+											i = N(e);
+											N, A = o(-6037), o(-6095);
+											e = A .. l;
+											A = o(-6083);
+											i[N] = e;
+											e, N = T, o(-6030);
+											i[N] = e;
+											e = h[A];
+											A = o(-6082);
+											N = e[A];
+											A = Y[r];
+											e = N(A, i);
+											i, N = nil, 1710998;
+										end;
+									end;
+								end;
+							end;
+						else
+							if N < 15304575 then
+								if 14381727 > N then
+									if N < 14068878 then
+										if N < 13611563 then
+											if N < 13492381 then
+												N = H();
+												Y[N] = f;
+												Z = b;
+												l = H();
+												T, f, i = o(-6066), N, o(-6170);
+												N = {};
+												Y[l] = N;
+												N = Y[f];
+												T = N[T];
+												T = T(N, i);
+												N = T and 3306614 or 4496561;
+											elseif 13552665 > N then
+												c = Y[a];
+												b = o(-6049);
+												N = c == b;
+												N = N and 6222415 or 642654;
+											else
+												r = o(-6036);
+												c = h[r];
+												Z, r = 1, o(-6088);
+												N = c[r];
+												z = Y[m[3]];
+												b = z[Z];
+												z = o(-6154);
+												r = b[z];
+												c = N(r);
+												r = o(-6001);
+												c = Y[a];
+												N = c[r];
+												r = 2;
+												c = N(r);
+												b = Y[m[4]];
+												z = o(-6164);
+												r = b[z];
+												N, c = r and 6428417 or 2891157, r;
+											end;
+										else
+											if 13840423 > N then
+												N, c = h[o(-6097)], {};
+											else
+												e, A = o(-6066), o(-6202);
+												i = Y[f];
+												N, e = 8357545, i[e];
+												e = e(i, A);
+												T = e;
+											end;
+										end;
+									else
+										if N > 14256843 then
+											if 14309613 > N then
+												z = r;
+												N = Y[m[2]];
+												f = N(Z);
+												N, Z = 3390742, nil;
+												j[z] = f;
+												z = nil;
+											else
+												c, N = {}, h[o(-6101)];
+											end;
+										else
+											if N < 14131273 then
+												i = o(-6102);
+												T = Y[z];
+												N = 4788049;
+												l = T[i];
+												Z = l;
+											elseif N < 14192160 then
+												r = o(-6086);
+												c = h[r];
+												r = o(-6128);
+												N = c[r];
+												c = o(-6032);
+												c = N[c];
+												c = c(N);
+												N = 13566999;
+											else
+												N = 16037630;
+											end;
+										end;
+									end;
+								else
+									if 15024327 > N then
+										if N < 14879593 then
+											if 14583507 > N then
+												N = Y[m[1]];
+												r, b, c = o(-5938), o(-6137), o(-5970);
+												a = Y[m[2]];
+												z = 1.06;
+												j = a[r];
+												c = N[c];
+												a = Y[m[3]];
+												r = { [b] = z };
+												c = c(N, j, a, r);
+												r, N, b = o(-6054), o(-5990), o(-6087);
+												N = c[N];
+												N = N(c);
+												N = Y[m[1]];
+												c, z = o(-5970), 0;
+												a = Y[m[2]];
+												j = a[r];
+												c = N[c];
+												a = Y[m[3]];
+												r = { [b] = z };
+												c = c(N, j, a, r);
+												N = o(-5990);
+												N = c[N];
+												N = N(c);
+												c = Y[m[2]];
+												j = o(-5999);
+												N = c[j];
+												N = N and 7478986 or 1070991;
+											elseif 14786253 > N then
+												b = J(8637579, { j });
+												r = o(-5962);
+												N = h[r];
+												r = N(b);
+												b = O(11839116, { j });
+												r = o(-5962);
+												a = d(a);
+												j = d(j);
+												N = h[r];
+												c = {};
+												r = N(b);
+												N = h[o(-6160)];
+											else
+												N = 5132854;
+												Z = Y[j];
+												f = o(-6009);
+												z = Z[f];
+												Z = o(-6068);
+												b = z[Z];
+												r = b;
+											end;
+										else
+											if 14947920 > N then
+												l = d(l);
+												N = 16068082;
+												f = d(f);
+												Z = nil;
+											else
+												j = H();
+												a = o(-6036);
+												Y[j] = R[1];
+												Z = o(-6193);
+												c = h[a];
+												a = o(-6088);
+												N = c[a];
+												a = .55;
+												c = N(a);
+												a, f = o(-6038), o(-6193);
+												c = h[a];
+												a = o(-6084);
+												N = c[a];
+												a = .8;
+												z = h[Z];
+												Z = o(-6116);
+												b = z[Z];
+												z = o(-6069);
+												r = b[z];
+												Z = h[f];
+												f = o(-6159);
+												z = Z[f];
+												Z = o(-6061);
+												b = z[Z];
+												c = N(a, r, b);
+												a = H();
+												Y[a] = c;
+												c = o(-5962);
+												r = W(14423101, { m[1], j, a });
+												N = h[c];
+												f = o(-5985);
+												c = N(r);
+												c = o(-6201);
+												N = h[c];
+												Z = Y[j];
+												z = Z[f];
+												f = o(-5982);
+												f = z[f];
+												Z = { f(z) };
+												z = { N(x(Z)) };
+												r, b, c = z[2], z[3], z[1];
+												z, N = c, 16068082;
+											end;
+										end;
+									else
+										if 15089559 > N then
+											N = c and 5924794 or 2944211;
+										elseif 15132718 > N then
+											N = Y[f];
+											T, i = o(-6066), o(-6046);
+											T = N[T];
+											T = T(N, i);
+											N = T and 15836531 or 3401338;
+										elseif N < 15226275 then
+											i, T = 1, o(-6117);
+											N = Y[l];
+											N[T] = i;
+											T, i = o(-6013), 1;
+											N = Y[l];
+											N[T] = i;
+											N = 3401338;
+										else
+											N, l = o(-5937), Z;
+											N, i = T[N], o(-5951);
+											N = N(T, i);
+											N = N and 13304625 or 1710998;
+										end;
+									end;
+								end;
+							else
+								if 16052856 > N then
+									if N > 15690248 then
+										if 15815542 > N then
+											G, F, y = 42, 238, o(-6027);
+											n = h[y];
+											u, A, w, y, t = 66, o(-5964), 174, o(-6195), o(-5961);
+											k = n[y];
+											S, U, y = 92, 82, 196;
+											n = k(y, S, G);
+											k, G, E = o(-6123), o(-6027), 134;
+											S = h[G];
+											D, G = 48, o(-6195);
+											y = S[G];
+											G = 184;
+											S = y(G, E, D);
+											y, D, P = o(-6180), o(-6027), 120;
+											E = h[D];
+											D = o(-6195);
+											G = E[D];
+											D, I = 226, 190;
+											E = G(D, w, U);
+											G, U, q = o(-6025), o(-6027), 205;
+											w = h[U];
+											U, s = o(-6195), 214;
+											D = w[U];
+											M, U = 132, 250;
+											w = D(U, s, M);
+											D, M = o(-5998), o(-6027);
+											s = h[M];
+											M = o(-6195);
+											U = s[M];
+											M = 255;
+											s = U(M, F, I);
+											I, U = o(-6027), o(-6100);
+											F = h[I];
+											I = o(-6195);
+											M = F[I];
+											I = 255;
+											F = M(I, q, P);
+											B, M, P = 32, o(-6106), o(-6027);
+											q = h[P];
+											P = o(-6195);
+											I = q[P];
+											P = 150;
+											q = I(P, u, B);
+											X = {
+													[t] = n,
+													[k] = S,
+													[y] = E,
+													[G] = w,
+													[D] = s,
+													[U] = F,
+													[M] = q,
+												};
+											n, t, u, G = o(-6093), o(-6133), 29, o(-6027);
+											S = h[G];
+											M, P, B, E, G = 18, 24, 18, 10, o(-6195);
+											y = S[G];
+											U, D, w, G = 13, 7, 19, 14;
+											S = y(G, E, D);
+											D = o(-6027);
+											E = h[D];
+											y, D = o(-6070), o(-6195);
+											G = E[D];
+											D = 26;
+											E = G(D, w, U);
+											F, U, G, s = 16, o(-6027), o(-6029), 28;
+											w = h[U];
+											U = o(-6195);
+											D = w[U];
+											U, q = 38, 38;
+											w = D(U, s, M);
+											D, M = o(-6186), o(-6027);
+											s = h[M];
+											M, I = o(-6195), 11;
+											U = s[M];
+											M = 22;
+											s = U(M, F, I);
+											I, U = o(-6027), o(-5986);
+											F = h[I];
+											I = o(-6195);
+											M = F[I];
+											I = 52;
+											F = M(I, q, P);
+											M, P = o(-6142), o(-6027);
+											q = h[P];
+											P = o(-6195);
+											I = q[P];
+											P = 40;
+											q = I(P, u, B);
+											k = {
+													[n] = S,
+													[y] = E,
+													[G] = w,
+													[D] = s,
+													[U] = F,
+													[M] = q,
+												};
+											n, D, w, s, M, S = o(-6109), o(-6027), 244, 186, 138, o(-6020);
+											E = h[D];
+											D, U = o(-6195), 214;
+											G = E[D];
+											D, I = 255, 92;
+											E = G(D, w, U);
+											P, G, q, U = 140, o(-6003), 216, o(-6027);
+											w = h[U];
+											F, U = 128, o(-6195);
+											D = w[U];
+											U = 214;
+											w = D(U, s, M);
+											D, M = o(-6134), o(-6027);
+											s = h[M];
+											M = o(-6195);
+											U = s[M];
+											M = 156;
+											s = U(M, F, I);
+											I, U = o(-6027), o(-6025);
+											F = h[I];
+											I = o(-6195);
+											M = F[I];
+											I = 255;
+											F = M(I, q, P);
+											y = {
+													[S] = E,
+													[G] = w,
+													[D] = s,
+													[U] = F,
+												};
+											c = { [A] = X, [t] = k, [n] = y };
+											k = o(-6017);
+											A = H();
+											Y[A] = c;
+											c, D = o(-5950), o(-5996);
+											X, G, t, s, I, U, n, w, y, M, S = c, o(-6058), o(-6163), .8, .8, o(-6154), o(-6138), 20, o(-6177), .9, o(-5963);
+											c = t .. X;
+											q, F, E, t = 1, 1.1, o(-6065), c;
+											c = {
+													[k] = t,
+													[n] = t,
+													[y] = t,
+													[S] = t,
+												};
+											y = o(-5939);
+											k = H();
+											Y[k] = c;
+											S = o(-6187);
+											n = {
+													[y] = S,
+													[G] = E,
+													[D] = w,
+													[U] = s,
+												};
+											G, s, U, S, D, X, E, w, t = o(-5974), o(-6154), 40, o(-5939), o(-6130), nil, o(-6058), o(-5996), nil;
+											y = {
+													[S] = G,
+													[E] = D,
+													[w] = U,
+													[s] = M,
+												};
+											E, s, G, w, M, a, U, D = o(-5994), 70, o(-5939), o(-6192), o(-6154), nil, o(-5996), o(-6058);
+											S = {
+													[G] = E,
+													[D] = w,
+													[U] = s,
+													[M] = F,
+												};
+											D, F, E, s, N, M, w, U = o(-6119), o(-6154), o(-5939), o(-5996), h[o(-5976)], 90, o(-6058), o(-6022);
+											G = {
+													[E] = D,
+													[w] = U,
+													[s] = M,
+													[F] = I,
+												};
+											s, U, D, M, F, I, w = o(-6171), o(-6058), o(-5939), o(-5996), 100, o(-6154), o(-5987);
+											E = {
+													[D] = w,
+													[U] = s,
+													[M] = F,
+													[I] = q,
+												};
+											s = H();
+											c = {
+													n,
+													y,
+													S,
+													G,
+													E,
+												};
+											n = H();
+											Y[n] = c;
+											I = H();
+											c = O(410630, {});
+											F = H();
+											S = H();
+											B = o(-6036);
+											y = H();
+											D = H();
+											Y[y] = c;
+											G = H();
+											c = V(3909587, { k, y });
+											E = H();
+											q = H();
+											Y[S] = c;
+											c = V(657615, { i });
+											Y[G] = c;
+											c = W(10174244, { r, e });
+											Y[E] = c;
+											i = d(i);
+											U = H();
+											M = H();
+											c = Q(3881540, {});
+											w = H();
+											Y[D] = c;
+											y = d(y);
+											c = O(752627, {});
+											Y[w] = c;
+											c = g(2352563, {});
+											Y[U] = c;
+											c = v(4232372, { w, U });
+											Y[s] = c;
+											c = O(892798, {
+													E,
+													l,
+													T,
+													b,
+													S,
+													G,
+													A,
+													w,
+													U,
+													D,
+													s,
+													n,
+													z,
+													f,
+												});
+											Y[M] = c;
+											c = J(1813575, {
+													z,
+													n,
+													b,
+													A,
+												});
+											Y[F] = c;
+											c = L(10613353, { k, Z });
+											Y[I] = c;
+											c = O(14965247, { b });
+											Y[q] = c;
+											b = d(b);
+											A = d(A);
+											l = d(l);
+											c = J(3877086, {
+													M,
+													F,
+													n,
+													e,
+													I,
+													q,
+												});
+											E = d(E);
+											G = d(G);
+											S = d(S);
+											r = d(r);
+											F = d(F);
+											T = d(T);
+											P = c;
+											z = d(z);
+											I = d(I);
+											w = d(w);
+											u = h[B];
+											q = d(q);
+											e = d(e);
+											n = d(n);
+											s = d(s);
+											B = o(-6085);
+											f = d(f);
+											U = d(U);
+											M = d(M);
+											D = d(D);
+											c = u[B];
+											k = d(k);
+											Z = d(Z);
+											u = c(P);
+											c, P = {}, nil;
+										elseif 15913139 > N then
+											i, T = 1, o(-6125);
+											N = Y[l];
+											N[T] = i;
+											N = 3401338;
+										elseif N < 16013689 then
+											M[c] = F;
+											P, N, c = o(-6121), I, o(-6117);
+											q = h[P];
+											P = o(-6167);
+											I = q[P];
+											P, u = 20, 50;
+											q = I(P, u);
+											I, ru = 100, o(-6121);
+											F = q / I;
+											M[c] = F;
+											c, N, F = o(-6067), 7786584, 0;
+											M[c] = F;
+											Ru, c, cu, P, F = o(-6121), o(-5948), 22, o(-6089), 3;
+											M[c] = F;
+											c, F, U, s = o(-6064), y, nil, nil;
+											M[c] = F;
+											u = 0;
+											c = Y[m[8]];
+											q = h[P];
+											P = o(-6084);
+											I = q[P];
+											P = 1;
+											q = { I(P, u) };
+											P, u, I, Nu = o(-6182), o(-6184), o(-6083), o(-6120);
+											F = c(M, x(q));
+											F = h[I];
+											I = o(-6082);
+											c = F[I];
+											ou = o(-6120);
+											I = Y[S];
+											hu = M[ou];
+											Hu, pu, ou = o(-6121), 28, o(-5954);
+											C = hu[ou];
+											hu = o(-6137);
+											B = C[hu];
+											xu = M[Nu];
+											C, Nu, Yu = o(-6104), o(-6145), o(-6121);
+											ou = xu[Nu];
+											xu = o(-6137);
+											hu = ou[xu];
+											ou = o(-6148);
+											mu = h[Ru];
+											Ru = o(-6167);
+											Nu = mu[Ru];
+											Ru = 10;
+											mu = Nu(Ru, pu);
+											Ku, ju, Nu = o(-6121), 20, 1000;
+											xu = mu / Nu;
+											pu = h[Ku];
+											Ku, Nu = o(-6167), o(-5977);
+											Ru = pu[Ku];
+											Ku = 8;
+											pu = Ru(Ku, cu);
+											Ru = 1000;
+											mu = pu / Ru;
+											cu = h[Yu];
+											Ru, Yu = o(-6004), o(-6167);
+											Ku = cu[Yu];
+											Yu = 10;
+											cu = Ku(Yu, ju);
+											Ku = 10;
+											pu = cu / Ku;
+											Ku = o(-6005);
+											au = h[Hu];
+											Hu = o(-6167);
+											ju = au[Hu];
+											au = ju();
+											Hu = h[ru];
+											ru = o(-5945);
+											ju = Hu[ru];
+											Yu = au * ju;
+											ju = 2;
+											cu = Yu * ju;
+											q = {
+													[P] = M,
+													[u] = B,
+													[C] = hu,
+													[ou] = xu,
+													[Nu] = mu,
+													[Ru] = pu,
+													[Ku] = cu,
+												};
+											M = nil;
+											F = c(I, q);
+										else
+											j = d(j);
+											c, N, r = {}, h[o(-6152)], nil;
+											a = d(a);
+										end;
+									else
+										if 15475868 > N then
+											if N < 15342434 then
+												i = W(11733362, {
+														m[1],
+														f,
+														a,
+														l,
+													});
+												T = o(-5962);
+												N = h[T];
+												T = N(i);
+												N = 14930593;
+											elseif 15409899 > N then
+												eu = o(-6182);
+												iu = h[eu];
+												eu = o(-6084);
+												c = iu[eu];
+												yu, eu = 34, o(-5972);
+												iu = c(eu);
+												ku, tu = 0, o(-5955);
+												Au = h[tu];
+												tu = o(-6131);
+												eu = Au[tu];
+												tu = 20;
+												Au = eu(tu, yu);
+												c, tu = o(-6120), o(-5955);
+												iu[c] = Au;
+												c = o(-6087);
+												Au = h[tu];
+												tu = o(-6131);
+												eu = Au[tu];
+												yu, tu = 26, 400;
+												Au = eu(tu, yu);
+												pF, yu, eu = o(-6009), o(-6109), 1;
+												iu[c] = Au;
+												c = o(-6117);
+												iu[c] = eu;
+												eu, c = o(-6136), o(-6151);
+												iu[c] = eu;
+												c = o(-6055);
+												tu = Y[m[7]];
+												Au = tu[yu];
+												tu = o(-6020);
+												eu = Au[tu];
+												Uu = o(-5964);
+												iu[c] = eu;
+												c, eu, yu = o(-6012), 16, o(-6193);
+												iu[c] = eu;
+												Gu, c = 26, o(-6122);
+												tu = h[yu];
+												yu = o(-6122);
+												Au = tu[yu];
+												tu = o(-6059);
+												eu = Au[tu];
+												iu[c] = eu;
+												c, yu, Xu, eu, Au = o(-5948), o(-6053), o(-5964), 11, o(-5953);
+												iu[c] = eu;
+												c = Y[m[10]];
+												eu = c(iu, Au);
+												eu, c, Au = Lu, o(-6064), o(-6182);
+												iu[c] = eu;
+												eu = h[Au];
+												Au = o(-6084);
+												c = eu[Au];
+												nu, Pu, Au = 0, o(-5964), o(-5972);
+												eu = c(Au);
+												c = o(-6189);
+												tu = h[yu];
+												yu = o(-6084);
+												Au = tu[yu];
+												yu = 1;
+												tu = Au(yu, ku);
+												eu[c] = tu;
+												c, yu = o(-6120), o(-5955);
+												tu = h[yu];
+												ku, yu = -20, o(-6084);
+												Au = tu[yu];
+												yu = 1;
+												tu = Au(yu, ku, nu, Gu);
+												eu[c] = tu;
+												ku, yu, Cu, c = 34, o(-5955), o(-5964), o(-6087);
+												tu = h[yu];
+												yu = o(-6131);
+												Au = tu[yu];
+												yu = 110;
+												tu = Au(yu, ku);
+												eu[c] = tu;
+												c, ku, Au = o(-6117), o(-5964), 1;
+												eu[c] = Au;
+												c, Au = o(-6151), o(-6146);
+												eu[c] = Au;
+												yu = Y[m[7]];
+												tu = yu[ku];
+												c, ku, yu = o(-6055), o(-6193), o(-6025);
+												Au = tu[yu];
+												Su = o(-6185);
+												eu[c] = Au;
+												c, Au = o(-6012), 30;
+												eu[c] = Au;
+												c = o(-6122);
+												yu = h[ku];
+												ku = o(-6122);
+												tu = yu[ku];
+												yu = o(-6165);
+												Au = tu[yu];
+												eu[c] = Au;
+												c, Au = o(-5948), 11;
+												eu[c] = Au;
+												tu = o(-6118);
+												c = Y[m[10]];
+												Au = c(eu, tu);
+												Au, c, tu = Lu, o(-6064), o(-6182);
+												eu[c] = Au;
+												Au = h[tu];
+												tu = o(-6084);
+												c = Au[tu];
+												Mu, tu = o(-5964), o(-5995);
+												Au = c(tu, eu);
+												Fu, ku = o(-5964), o(-6039);
+												yu = h[ku];
+												c, ku = o(-6021), o(-6084);
+												tu = yu[ku];
+												Gu = h[Su];
+												su, Su = o(-5964), o(-6084);
+												nu = Gu[Su];
+												Du = Y[m[7]];
+												Su = 0;
+												wu = Du[Uu];
+												Du = o(-5998);
+												Eu = wu[Du];
+												Gu = nu(Su, Eu);
+												Eu = o(-6185);
+												Su = h[Eu];
+												Eu = o(-6084);
+												nu = Su[Eu];
+												Uu = Y[m[7]];
+												Du = Uu[Mu];
+												Eu, Uu = .5, o(-6025);
+												wu = Du[Uu];
+												Su = nu(Eu, wu);
+												wu = o(-6185);
+												Eu = h[wu];
+												wu = o(-6084);
+												nu = Eu[wu];
+												wu = 1;
+												Mu = Y[m[7]];
+												Uu = Mu[su];
+												Mu = o(-6180);
+												Du = Uu[Mu];
+												Eu = { nu(wu, Du) };
+												ku = { Gu, Su, x(Eu) };
+												yu = tu(ku);
+												Au[c] = yu;
+												yu = o(-6182);
+												tu = h[yu];
+												yu = o(-6084);
+												c = tu[yu];
+												Su, Gu, Eu, yu = 0, 78, 10, o(-6170);
+												tu = c(yu);
+												c, nu = o(-6120), o(-5955);
+												ku = h[nu];
+												nu = o(-6131);
+												yu = ku[nu];
+												nu = 20;
+												ku = yu(nu, Gu);
+												tu[c] = ku;
+												c, Gu, nu = o(-6087), -40, o(-5955);
+												ku = h[nu];
+												nu = o(-6084);
+												yu = ku[nu];
+												nu = 1;
+												ku = yu(nu, Gu, Su, Eu);
+												Su = 0;
+												tu[c] = ku;
+												Gu = o(-6133);
+												nu = Y[m[7]];
+												ku = nu[Gu];
+												c, nu = o(-6071), o(-5986);
+												yu = ku[nu];
+												tu[c] = yu;
+												c, yu = o(-6067), 0;
+												tu[c] = yu;
+												yu, c, Du = 11, o(-5948), o(-6185);
+												tu[c] = yu;
+												c, yu = o(-6064), Lu;
+												tu[c] = yu;
+												c = Y[m[8]];
+												Gu = o(-6089);
+												nu = h[Gu];
+												Gu = o(-6084);
+												ku = nu[Gu];
+												Gu = 1;
+												nu = { ku(Gu, Su) };
+												Su = o(-5964);
+												yu = c(tu, x(nu));
+												c = Y[m[9]];
+												Gu = Y[m[7]];
+												nu = Gu[Su];
+												Gu = o(-6123);
+												ku = nu[Gu];
+												Gu, nu = .4, 1;
+												yu = c(tu, ku, nu, Gu);
+												Eu, qu, Su, ku, Iu = 255, o(-5964), 1, o(-6182), o(-5964);
+												yu = h[ku];
+												ku = o(-6084);
+												c = yu[ku];
+												ku = o(-6170);
+												yu = c(ku);
+												Gu = o(-5955);
+												nu = h[Gu];
+												Gu = o(-5958);
+												ku = nu[Gu];
+												c, Gu = o(-6087), 0;
+												nu = ku(Gu, Su);
+												yu[c] = nu;
+												c, Gu = o(-6071), o(-6027);
+												nu = h[Gu];
+												Gu = o(-6195);
+												ku = nu[Gu];
+												Su, Gu = 255, 255;
+												nu = ku(Gu, Su, Eu);
+												ku = 0;
+												yu[c] = nu;
+												Su, Eu, c = o(-6089), 0, o(-6067);
+												yu[c] = ku;
+												ku, c = 12, o(-5948);
+												yu[c] = ku;
+												c, ku = o(-6064), tu;
+												yu[c] = ku;
+												c = Y[m[8]];
+												Gu = h[Su];
+												Su = o(-6084);
+												nu = Gu[Su];
+												Su = 1;
+												Gu = { nu(Su, Eu) };
+												nu = o(-6182);
+												ku = c(yu, x(Gu));
+												ku = h[nu];
+												nu = o(-6084);
+												c = ku[nu];
+												nu = o(-5995);
+												ku = c(nu, yu);
+												Su, c = o(-6039), o(-6021);
+												Gu = h[Su];
+												Su = o(-6084);
+												nu = Gu[Su];
+												wu = h[Du];
+												Du = o(-6084);
+												Eu = wu[Du];
+												su = Y[m[7]];
+												uu = 255;
+												Mu = su[Fu];
+												su = o(-5961);
+												Uu = Mu[su];
+												Du = 0;
+												wu = Eu(Du, Uu);
+												Uu = o(-6185);
+												Du = h[Uu];
+												Uu = o(-6084);
+												Eu = Du[Uu];
+												Uu = .4;
+												Fu = Y[m[7]];
+												su = Fu[Iu];
+												Fu = o(-6180);
+												Mu = su[Fu];
+												Du = Eu(Uu, Mu);
+												Mu = o(-6185);
+												Uu = h[Mu];
+												Mu = o(-6084);
+												Eu = Uu[Mu];
+												Mu = .75;
+												Iu = Y[m[7]];
+												Fu = Iu[qu];
+												Iu = o(-6025);
+												su = Fu[Iu];
+												Uu = Eu(Mu, su);
+												su = o(-6185);
+												Mu = h[su];
+												su = o(-6084);
+												Eu = Mu[su];
+												qu = Y[m[7]];
+												Iu = qu[Pu];
+												su, qu = 1, o(-5998);
+												Fu = Iu[qu];
+												Mu = { Eu(su, Fu) };
+												Su = {
+														wu,
+														Du,
+														Uu,
+														x(Mu),
+													};
+												Gu = nu(Su);
+												ku[c] = Gu;
+												wu, Du, Gu = o(-5955), 0, o(-6182);
+												nu = h[Gu];
+												Uu, qu, Gu = 1, 255, o(-6084);
+												c = nu[Gu];
+												Gu = o(-6170);
+												nu = c(Gu);
+												Gu = H();
+												Y[Gu] = nu;
+												nu = o(-6087);
+												c = Y[Gu];
+												Eu = h[wu];
+												wu = o(-6084);
+												Su = Eu[wu];
+												Mu, wu = 0, .35;
+												Eu = Su(wu, Du, Uu, Mu);
+												c[nu] = Eu;
+												Su = 1;
+												c = Y[Gu];
+												Pu, nu = 255, o(-6117);
+												c[nu] = Su;
+												nu = o(-5948);
+												c = Y[Gu];
+												Su = 13;
+												c[nu] = Su;
+												Su = yu;
+												c = Y[Gu];
+												nu = o(-6064);
+												c[nu] = Su;
+												Su = o(-6182);
+												nu = h[Su];
+												Su = o(-6084);
+												c = nu[Su];
+												wu, Su, Iu = o(-6039), o(-5995), o(-6027);
+												nu = c(Su);
+												Eu = h[wu];
+												c, Mu = o(-6021), o(-6185);
+												wu = o(-6084);
+												Su = Eu[wu];
+												Uu = h[Mu];
+												Mu = o(-6084);
+												Du = Uu[Mu];
+												Fu = h[Iu];
+												Iu, Mu = o(-6195), 0;
+												su = Fu[Iu];
+												Iu = 255;
+												Fu = { su(Iu, qu, Pu) };
+												qu = o(-6027);
+												Uu = Du(Mu, x(Fu));
+												Pu, su = 255, o(-6185);
+												Mu = h[su];
+												su = o(-6084);
+												Du = Mu[su];
+												su = 1;
+												Iu = h[qu];
+												qu = o(-6195);
+												Fu = Iu[qu];
+												qu = 255;
+												Iu = { Fu(qu, Pu, uu) };
+												Mu = { Du(su, x(Iu)) };
+												wu = { Uu, x(Mu) };
+												Eu = Su(wu);
+												nu[c] = Eu;
+												wu, c = o(-6062), o(-6125);
+												Eu = h[wu];
+												Mu, Fu, wu, su = o(-6173), .3, o(-6084), 1;
+												Su = Eu[wu];
+												Uu = h[Mu];
+												Mu, RF = o(-6084), o(-5966);
+												Du = Uu[Mu];
+												Mu = 0;
+												Uu = Du(Mu, su);
+												su = o(-6173);
+												Mu = h[su];
+												Iu, su = 1, o(-6084);
+												Du = Mu[su];
+												su = .5;
+												Mu = Du(su, Fu);
+												Fu = o(-6173);
+												su = h[Fu];
+												Fu = o(-6084);
+												Du = su[Fu];
+												Fu = 1;
+												su = { Du(Fu, Iu) };
+												Du, wu = o(-6053), { Uu, Mu, x(su) };
+												Eu = Su(wu);
+												nu[c] = Eu;
+												c = o(-6064);
+												Su = Y[Gu];
+												Eu = o(-6182);
+												nu[c] = Su;
+												Su = h[Eu];
+												Eu = o(-6084);
+												c = Su[Eu];
+												Eu = o(-6170);
+												Su = c(Eu);
+												wu = h[Du];
+												Du = o(-6084);
+												Uu = .5;
+												Eu = wu[Du];
+												c, Du = o(-6189), .5;
+												wu = Eu(Du, Uu);
+												Uu, Du = .5, o(-5955);
+												Su[c] = wu;
+												c = o(-6120);
+												wu = h[Du];
+												N, Du = h[o(-6023)], o(-5958);
+												Eu = wu[Du];
+												Du = 1;
+												wu = Eu(Du, Uu);
+												Du = o(-5955);
+												Su[c] = wu;
+												c = o(-6087);
+												wu = h[Du];
+												Du = o(-6131);
+												Eu = wu[Du];
+												Uu, Du, su = 14, 14, .5;
+												wu = Eu(Du, Uu);
+												Uu = o(-5964);
+												Su[c] = wu;
+												Du = Y[m[7]];
+												wu = Du[Uu];
+												c, Uu, Mu, Du = o(-6071), o(-6089), 0, o(-5998);
+												Eu = wu[Du];
+												Su[c] = Eu;
+												c, Eu = o(-6067), 0;
+												Su[c] = Eu;
+												Eu, c = 14, o(-5948);
+												Su[c] = Eu;
+												Eu, c = yu, o(-6064);
+												Su[c] = Eu;
+												c = Y[m[8]];
+												Du = h[Uu];
+												Uu = o(-6084);
+												wu = Du[Uu];
+												Uu, mF = 1, o(-6158);
+												Du = { wu(Uu, Mu) };
+												Mu = o(-5964);
+												Eu = c(Su, x(Du));
+												c = Y[m[9]];
+												Uu = Y[m[7]];
+												Du = Uu[Mu];
+												NF, Uu = o(-6076), o(-6025);
+												wu = Du[Uu];
+												Du, Uu = 3, .15;
+												Eu = c(Su, wu, Du, Uu);
+												wu = H();
+												Y[wu] = Eu;
+												Du = o(-6182);
+												Eu = h[Du];
+												Mu, Du = o(-6053), o(-6084);
+												c = Eu[Du];
+												Du = o(-6170);
+												Eu = c(Du);
+												c = o(-6189);
+												Uu = h[Mu];
+												Mu = o(-6084);
+												Du = Uu[Mu];
+												Mu = 1;
+												Uu = Du(Mu, su);
+												Eu[c] = Uu;
+												Mu, c = o(-5955), o(-6120);
+												Uu = h[Mu];
+												Mu = o(-5958);
+												Du = Uu[Mu];
+												su, Mu = .5, 1;
+												Uu = Du(Mu, su);
+												Eu[c] = Uu;
+												c, Mu = o(-6087), o(-5955);
+												Uu = h[Mu];
+												Mu = o(-6131);
+												Du = Uu[Mu];
+												su, Mu = 10, 60;
+												Uu = Du(Mu, su);
+												Du = 1;
+												Eu[c] = Uu;
+												oF, su, c = o(-6181), o(-6039), o(-6117);
+												Eu[c] = Du;
+												Du, qu, Uu, c = 13, o(-6185), o(-6182), o(-5948);
+												Eu[c] = Du;
+												c, Du = o(-6064), Su;
+												Eu[c] = Du;
+												Du = h[Uu];
+												Uu = o(-6084);
+												c = Du[Uu];
+												Uu = o(-5995);
+												Du = c(Uu, Eu);
+												c = o(-6021);
+												Mu = h[su];
+												su = o(-6084);
+												Uu = Mu[su];
+												Iu = h[qu];
+												qu = o(-6084);
+												Fu = Iu[qu];
+												Bu = Y[m[7]];
+												uu = Bu[Xu];
+												Bu = o(-5998);
+												Pu = uu[Bu];
+												qu = 0;
+												Iu = Fu(qu, Pu);
+												Pu = o(-6185);
+												qu = h[Pu];
+												Pu = o(-6084);
+												Fu = qu[Pu];
+												Xu = Y[m[7]];
+												Pu = 1;
+												Bu = Xu[Cu];
+												Xu = o(-5961);
+												uu = Bu[Xu];
+												qu = { Fu(Pu, uu) };
+												su = { Iu, x(qu) };
+												Mu = Uu(su);
+												su = o(-6062);
+												Du[c] = Mu;
+												Mu = h[su];
+												c, Cu, xF, Pu, su = o(-6125), o(-6199), o(-6150), 1, o(-6084);
+												Uu = Mu[su];
+												qu = o(-6173);
+												Iu = h[qu];
+												qu = o(-6084);
+												Fu = Iu[qu];
+												qu, uu = 0, .5;
+												Iu = Fu(qu, Pu);
+												Pu = o(-6173);
+												qu = h[Pu];
+												Pu = o(-6084);
+												Fu = qu[Pu];
+												Pu = 1;
+												qu = { Fu(Pu, uu) };
+												su = { Iu, x(qu) };
+												Mu = Uu(su);
+												Du[c] = Mu;
+												Fu, Bu, Mu = o(-5955), o(-5999), o(-6182);
+												Uu = h[Mu];
+												Mu = o(-6084);
+												c = Uu[Mu];
+												Mu = o(-5972);
+												Uu = c(Mu);
+												su = h[Fu];
+												c, qu, Fu = o(-6120), 0, o(-6131);
+												Mu = su[Fu];
+												Iu, Fu = 104, 20;
+												su = Mu(Fu, Iu);
+												Uu[c] = su;
+												Iu, Pu, c, Fu = -40, 18, o(-6087), o(-5955);
+												su = h[Fu];
+												Fu = o(-6084);
+												Mu = su[Fu];
+												Fu = 1;
+												su = Mu(Fu, Iu, qu, Pu);
+												Uu[c] = su;
+												Mu, c = 1, o(-6117);
+												Uu[c] = Mu;
+												Iu, Mu, c = o(-6109), o(-6018), o(-6151);
+												Uu[c] = Mu;
+												c = o(-6055);
+												Fu = Y[m[7]];
+												su = Fu[Iu];
+												Fu, Iu = o(-6003), o(-6193);
+												Mu = su[Fu];
+												Uu[c] = Mu;
+												Mu, c = .35, o(-6043);
+												Uu[c] = Mu;
+												Mu, c = 10, o(-6012);
+												Uu[c] = Mu;
+												Fu = h[Iu];
+												c, Iu = o(-6122), o(-6122);
+												su = Fu[Iu];
+												Fu = o(-6132);
+												Mu = su[Fu];
+												Uu[c] = Mu;
+												c, Mu = o(-5948), 11;
+												Uu[c] = Mu;
+												su = o(-5953);
+												c = Y[m[10]];
+												Mu = c(Uu, su);
+												Fu, Iu, Mu, c = o(-6079), o(-5938), Lu, o(-6064);
+												Uu[c] = Mu;
+												c = 0;
+												Mu = H();
+												Y[Mu] = c;
+												Pu = o(-6054);
+												su = Y[m[13]];
+												c = su[Fu];
+												Fu = O(11200226, {
+														Mu,
+														Hu,
+														ru,
+														I,
+														cu,
+														bu,
+														du,
+														ju,
+														au,
+														wu,
+														Gu,
+														hu,
+														Yu,
+														Ru,
+														S,
+														z,
+														m[14],
+														E,
+													});
+												su = o(-5940);
+												su = c[su];
+												su = su(c, Fu);
+												Fu = o(-5985);
+												qu = Y[D];
+												uu = Y[b];
+												Xu = Y[z];
+												hF = Y[Z];
+												c = {
+														[Fu] = i,
+														[Iu] = qu,
+														[Pu] = uu,
+														[Bu] = Xu,
+														[Cu] = hF,
+														[oF] = Nu,
+														[NF] = iu,
+														[xF] = eu,
+														[RF] = yu,
+														[mF] = Tu,
+														[pF] = su,
+													};
+												c = { c };
+											else
+												c = o(-6037);
+												N = r[c];
+												a = N;
+												N = 1619882;
+											end;
+										else
+											if 15538212 > N then
+												c, N = {}, h[o(-5973)];
+											else
+												N = T and 10169514 or 746625;
+											end;
+										end;
+									end;
+								else
+									if 16455626 > N then
+										if N < 16140292 then
+											if 16084143 > N then
+												b, f = z(r, b);
+												N = b and 13446432 or 10709924;
+											elseif N < 16115677 then
+												E = o(-6182);
+												G = h[E];
+												E = o(-6084);
+												c = G[E];
+												E = o(-6170);
+												G = c(E);
+												E = H();
+												Y[E] = G;
+												c = Y[E];
+												G, F, I, U = o(-6189), 24, 52, o(-6053);
+												w = h[U];
+												M, q, U = .5, .5, o(-6084);
+												D = w[U];
+												s, U = .5, .5;
+												w = D(U, s);
+												c[G] = w;
+												G = o(-6120);
+												c = Y[E];
+												U, s = o(-5955), .5;
+												w = h[U];
+												U = o(-5958);
+												D = w[U];
+												U = .5;
+												w = D(U, s);
+												Ru, U = o(-5964), o(-5955);
+												c[G] = w;
+												c = Y[E];
+												w = h[U];
+												G, U = o(-6087), o(-6131);
+												D = w[U];
+												s, U = 400, 660;
+												w = D(U, s);
+												c[G] = w;
+												D = 1;
+												c = Y[E];
+												s, u, G = o(-6053), o(-6173), o(-6117);
+												c[G] = D;
+												c = Y[E];
+												D, G = 5, o(-5948);
+												c[G] = D;
+												G, D = o(-6064), e;
+												c = Y[E];
+												c[G] = D;
+												D = o(-6182);
+												G = h[D];
+												D = o(-6084);
+												c = G[D];
+												D = o(-5988);
+												w = Y[E];
+												G = c(D, w);
+												D = H();
+												Lu, cu, P, w = o(-5964), 9, 0, .88;
+												Y[D] = G;
+												G = o(-6137);
+												c = Y[D];
+												c[G] = w;
+												w = g(1237223, { m[4], D });
+												G = o(-5962);
+												c = h[G];
+												G = c(w);
+												w = o(-6182);
+												G = h[w];
+												w = o(-6084);
+												c = G[w];
+												w, B = o(-6170), .25;
+												G = c(w);
+												U = h[s];
+												s = o(-6084);
+												w = U[s];
+												c, s = o(-6189), .5;
+												U = w(s, M);
+												M = .5;
+												G[c] = U;
+												s, c = o(-5955), o(-6120);
+												U = h[s];
+												s = o(-5958);
+												w = U[s];
+												s = .5;
+												U = w(s, M);
+												C = 1;
+												G[c] = U;
+												M, c, s, du = 400, o(-6087), o(-5955), 0;
+												U = h[s];
+												s = o(-6131);
+												w = U[s];
+												s = 660;
+												U = w(s, M);
+												M = o(-6133);
+												G[c] = U;
+												s = Y[m[7]];
+												U = s[M];
+												s = o(-6142);
+												w = U[s];
+												c = o(-6071);
+												G[c] = w;
+												w, c, pu = .12, o(-6117), o(-5964);
+												G[c] = w;
+												w, c = 0, o(-6067);
+												G[c] = w;
+												c, w = o(-6111), 13953544 > 344653;
+												G[c] = w;
+												c, M, w = o(-5948), o(-6089), 6;
+												G[c] = w;
+												c, lu = o(-6064), o(-5964);
+												w = Y[E];
+												G[c] = w;
+												c = Y[m[8]];
+												s = h[M];
+												M = o(-6084);
+												U = s[M];
+												M = 0;
+												s = { U(M, F) };
+												w = c(G, x(s));
+												U = o(-6182);
+												w = h[U];
+												U = o(-6084);
+												c = w[U];
+												U = o(-6129);
+												w = c(U);
+												M = o(-5955);
+												c = o(-6087);
+												s = h[M];
+												M = o(-5958);
+												U = s[M];
+												M, F = 1, 1;
+												s = U(M, F);
+												w[c] = s;
+												c, U, M, Ku, mu = o(-6117), 1, o(-6027), o(-5964), o(-5964);
+												w[c] = U;
+												c, U, F = o(-6031), o(-6196), 92;
+												w[c] = U;
+												c, hu = o(-6007), o(-6185);
+												s = h[M];
+												M = o(-6195);
+												U = s[M];
+												M = 120;
+												s = U(M, F, I);
+												F = o(-6193);
+												w[c] = s;
+												c, U = o(-6013), .6;
+												w[c] = U;
+												M = h[F];
+												F, c = o(-6050), o(-6050);
+												s = M[F];
+												M, F, I = o(-6183), o(-6089), 24;
+												U = s[M];
+												w[c] = U;
+												c, U = o(-5948), 6;
+												w[c] = U;
+												c, U = o(-6064), G;
+												w[c] = U;
+												c = Y[m[8]];
+												M = h[F];
+												F = o(-6084);
+												s = M[F];
+												F = 0;
+												M = { s(F, I) };
+												U = c(w, x(M));
+												s = o(-6182);
+												U = h[s];
+												s = o(-6084);
+												c = U[s];
+												s = o(-6170);
+												U = c(s);
+												I = 0;
+												F, c = o(-5955), o(-6087);
+												M = h[F];
+												F = o(-6084);
+												s = M[F];
+												F = 1;
+												M = s(F, I, q, P);
+												U[c] = M;
+												I, c, q, F = 226, o(-6071), 160, o(-6027);
+												M = h[F];
+												F = o(-6195);
+												s = M[F];
+												F = 255;
+												M = s(F, I, q);
+												s = .78;
+												U[c] = M;
+												c = o(-6117);
+												U[c] = s;
+												s, c = 0, o(-6067);
+												U[c] = s;
+												I, s, c = o(-6089), 7, o(-5948);
+												U[c] = s;
+												s, q, c, au = G, 24, o(-6064), o(-5964);
+												U[c] = s;
+												c = Y[m[8]];
+												F = h[I];
+												I = o(-6084);
+												M = F[I];
+												I = 0;
+												F = { M(I, q) };
+												s = c(U, x(F));
+												M = o(-6182);
+												s = h[M];
+												Ou, M = o(-5964), o(-6084);
+												c = s[M];
+												M = o(-5995);
+												s = c(M, U);
+												I, M, c = o(-6062), 90, o(-6080);
+												s[c] = M;
+												c = o(-6125);
+												F = h[I];
+												I = o(-6084);
+												M = F[I];
+												P = h[u];
+												u = o(-6084);
+												q = P[u];
+												u = 0;
+												P = q(u, B);
+												B = o(-6173);
+												u = h[B];
+												B = o(-6084);
+												q = u[B];
+												B = 1;
+												u = { q(B, C) };
+												I = { P, x(u) };
+												F = M(I);
+												s[c] = F;
+												c = Y[m[9]];
+												q = Y[m[7]];
+												P = o(-5964);
+												I = q[P];
+												q = o(-6180);
+												F = I[q];
+												q, I = .35, 1.5;
+												M = c(G, F, I, q);
+												I = o(-6182);
+												F = h[I];
+												I = o(-6084);
+												c = F[I];
+												I, u = o(-5995), o(-6039);
+												F = c(I, M);
+												I = H();
+												Y[I] = F;
+												F = o(-6021);
+												c = Y[I];
+												P = h[u];
+												u = o(-6084);
+												q = P[u];
+												C = h[hu];
+												hu = o(-6084);
+												B = C[hu];
+												hu = 0;
+												Nu = Y[m[7]];
+												xu = Nu[mu];
+												Nu = o(-5961);
+												ou = xu[Nu];
+												C = B(hu, ou);
+												ou = o(-6185);
+												hu = h[ou];
+												ou = o(-6084);
+												B = hu[ou];
+												mu = Y[m[7]];
+												ou = .35;
+												Nu = mu[Ru];
+												mu, Vu = o(-6025), o(-5964);
+												xu = Nu[mu];
+												hu = B(ou, xu);
+												xu = o(-6185);
+												ou = h[xu];
+												xu = o(-6084);
+												B = ou[xu];
+												xu = .65;
+												Ru = Y[m[7]];
+												mu = Ru[pu];
+												Ru = o(-5998);
+												Nu = mu[Ru];
+												ou = B(xu, Nu);
+												Nu, Qu = o(-6185), 160;
+												xu = h[Nu];
+												Nu = o(-6084);
+												B = xu[Nu];
+												Nu = 1;
+												pu = Y[m[7]];
+												Ru = pu[Ku];
+												pu = o(-6123);
+												mu = Ru[pu];
+												xu = { B(Nu, mu) };
+												u = {
+														C,
+														hu,
+														ou,
+														x(xu),
+													};
+												P = q(u);
+												u = o(-5955);
+												c[F] = P;
+												C, q = 24, o(-6182);
+												F = h[q];
+												ou, q = o(-6185), o(-6084);
+												c = F[q];
+												q = o(-6170);
+												F = c(q);
+												c = o(-6087);
+												P = h[u];
+												u = o(-5958);
+												q = P[u];
+												u, B = 1, 1;
+												P = q(u, B);
+												q = 1;
+												F[c] = P;
+												c = o(-6117);
+												F[c] = q;
+												q, c = 0, o(-6067);
+												F[c] = q;
+												mu, c, q, bu = o(-6027), o(-5948), 6, 0;
+												F[c] = q;
+												c, B, q = o(-6064), o(-6089), G;
+												F[c] = q;
+												c = Y[m[8]];
+												u = h[B];
+												B = o(-6084);
+												P = u[B];
+												B = 0;
+												u = { P(B, C) };
+												P = o(-6182);
+												q = c(F, x(u));
+												q = h[P];
+												P = o(-6084);
+												c = q[P];
+												B, P = o(-6039), o(-5995);
+												q = c(P, F);
+												Ru = 31;
+												u = h[B];
+												c, B = o(-6021), o(-6084);
+												P = u[B];
+												hu = h[ou];
+												ou = o(-6084);
+												C = hu[ou];
+												ou, Ku, pu = 0, 13, 19;
+												Nu = h[mu];
+												mu = o(-6195);
+												xu = Nu[mu];
+												mu = 42;
+												Nu = { xu(mu, Ru, pu) };
+												Ru = o(-6027);
+												hu = C(ou, x(Nu));
+												xu, pu = o(-6185), 20;
+												ou = h[xu];
+												xu = o(-6084);
+												C = ou[xu];
+												mu = h[Ru];
+												xu, Ru = .55, o(-6195);
+												Nu = mu[Ru];
+												Ru = 28;
+												mu = { Nu(Ru, pu, Ku) };
+												ou = C(xu, x(mu));
+												Ku, Nu = 13, o(-6185);
+												xu = h[Nu];
+												pu, Nu = o(-6027), o(-6084);
+												C = xu[Nu];
+												Nu = 1;
+												Ru = h[pu];
+												pu = o(-6195);
+												mu = Ru[pu];
+												pu = 18;
+												Ru = { mu(pu, Ku, cu) };
+												xu = { C(Nu, x(Ru)) };
+												B = { hu, ou, x(xu) };
+												u = P(B);
+												q[c] = u;
+												u, C, P, c = o(-6182), o(-5955), 135, o(-6080);
+												q[c] = P;
+												P = h[u];
+												u = o(-6084);
+												c = P[u];
+												xu, hu, u = 160, 0, o(-6170);
+												P = c(u);
+												c = o(-6087);
+												B = h[C];
+												C = o(-6084);
+												u = B[C];
+												C, ou, Wu = 1, 0, o(-6185);
+												B = u(C, hu, ou, xu);
+												u, ou = 1, 24;
+												P[c] = B;
+												c = o(-6117);
+												P[c] = u;
+												u, c, Nu, hu = 15194903 >= 417954, o(-6111), 0, o(-6089);
+												P[c] = u;
+												u, c = 7, o(-5948);
+												P[c] = u;
+												u, c = G, o(-6064);
+												P[c] = u;
+												c = Y[m[8]];
+												C = h[hu];
+												hu = o(-6084);
+												B = C[hu];
+												xu, hu = 1, 0;
+												C = { B(hu, ou) };
+												B, hu = o(-6182), o(-5955);
+												u = c(P, x(C));
+												u = h[B];
+												B = o(-6084);
+												c = u[B];
+												B, ou = o(-6129), 0;
+												u = c(B);
+												C = h[hu];
+												hu = o(-6084);
+												B = C[hu];
+												hu = 1;
+												c = o(-6087);
+												C = B(hu, ou, xu, Nu);
+												u[c] = C;
+												c, B, hu, pu, C = o(-6117), 1, o(-6027), .4, o(-6138);
+												u[c] = B;
+												xu, c, ou = 78, o(-6031), 138;
+												B = f[C];
+												u[c] = B;
+												ju, iu, Ru, tu = o(-5964), o(-5964), .05, -26;
+												C = h[hu];
+												hu, mu, c = o(-6195), o(-6173), o(-6007);
+												B = C[hu];
+												hu = 180;
+												C = B(hu, ou, xu);
+												u[c] = C;
+												B, c = .25, o(-6013);
+												u[c] = B;
+												ou, c = o(-6193), o(-6050);
+												hu = h[ou];
+												ou = o(-6050);
+												C = hu[ou];
+												hu = o(-6183);
+												B = C[hu];
+												xu = 24;
+												u[c] = B;
+												B, ou, c = 7, o(-6089), o(-5948);
+												u[c] = B;
+												c, B = o(-6064), P;
+												u[c] = B;
+												c = Y[m[8]];
+												hu = h[ou];
+												ou = o(-6084);
+												C = hu[ou];
+												ou = 0;
+												hu = { C(ou, xu) };
+												C, ou = o(-6182), o(-6062);
+												B = c(u, x(hu));
+												B = h[C];
+												C = o(-6084);
+												c = B[C];
+												C = o(-5995);
+												B = c(C, u);
+												C, c, Ku = 90, o(-6080), 1;
+												B[c] = C;
+												hu = h[ou];
+												c, ou = o(-6125), o(-6084);
+												C = hu[ou];
+												Nu = h[mu];
+												mu = o(-6084);
+												xu = Nu[mu];
+												mu = 0;
+												Nu = xu(mu, Ru);
+												Ru = o(-6173);
+												mu = h[Ru];
+												Ru = o(-6084);
+												xu = mu[Ru];
+												Ru = .65;
+												mu = xu(Ru, pu);
+												pu = o(-6173);
+												Ru = h[pu];
+												pu = o(-6084);
+												xu = Ru[pu];
+												pu = 1;
+												Ru = { xu(pu, Ku) };
+												ou = { Nu, mu, x(Ru) };
+												hu = C(ou);
+												B[c] = hu;
+												pu, hu, Nu = 0, o(-6182), o(-5955);
+												C = h[hu];
+												hu = o(-6084);
+												c = C[hu];
+												hu = o(-6170);
+												C = c(hu);
+												hu = H();
+												Y[hu] = C;
+												C = o(-6087);
+												c = Y[hu];
+												Ru = 1;
+												xu = h[Nu];
+												Nu = o(-6084);
+												ou = xu[Nu];
+												Nu, mu = .5, 0;
+												xu = ou(Nu, mu, Ru, pu);
+												c[C] = xu;
+												c = Y[hu];
+												C, Nu = o(-6120), o(-5955);
+												xu = h[Nu];
+												Nu = o(-5958);
+												ou = xu[Nu];
+												mu, Nu = 0, -0.6;
+												xu = ou(Nu, mu);
+												ou = 1;
+												c[C] = xu;
+												C = o(-6117);
+												c = Y[hu];
+												c[C] = ou;
+												ou = 0;
+												c = Y[hu];
+												C = o(-6067);
+												c[C] = ou;
+												C, ou = o(-6080), 12;
+												c = Y[hu];
+												c[C] = ou;
+												ou, C, pu = 8, o(-5948), o(-6185);
+												c = Y[hu];
+												c[C] = ou;
+												C = o(-6064);
+												c = Y[hu];
+												ou = P;
+												c[C] = ou;
+												ou = o(-6182);
+												C = h[ou];
+												ou = o(-6084);
+												c = C[ou];
+												ou, Nu = o(-5995), o(-6039);
+												C = c(ou);
+												c = o(-6021);
+												xu = h[Nu];
+												Nu = o(-6084);
+												ou = xu[Nu];
+												Ru = h[pu];
+												pu = o(-6084);
+												mu = Ru[pu];
+												Yu = Y[m[7]];
+												pu = 0;
+												cu = Yu[ju];
+												Yu = o(-5998);
+												Ku = cu[Yu];
+												Ru = mu(pu, Ku);
+												Ku = o(-6185);
+												pu = h[Ku];
+												Ku = o(-6084);
+												mu = pu[Ku];
+												Ku = 1;
+												ju = Y[m[7]];
+												Yu = ju[au];
+												au, ju = 120, o(-5998);
+												cu = Yu[ju];
+												Yu = 1;
+												pu = { mu(Ku, cu) };
+												Nu = { Ru, x(pu) };
+												pu = o(-6173);
+												xu = ou(Nu);
+												C[c] = xu;
+												Nu, c = o(-6062), o(-6125);
+												xu = h[Nu];
+												Nu = o(-6084);
+												ou = xu[Nu];
+												Ru = h[pu];
+												Ku, pu = 1, o(-6084);
+												mu = Ru[pu];
+												pu = 0;
+												Ru = mu(pu, Ku);
+												Ku = o(-6173);
+												pu = h[Ku];
+												cu, Ku = .55, o(-6084);
+												mu = pu[Ku];
+												Ku = .5;
+												pu = mu(Ku, cu);
+												cu = o(-6173);
+												Ku = h[cu];
+												cu = o(-6084);
+												mu = Ku[cu];
+												cu = 1;
+												Ku = { mu(cu, Yu) };
+												Nu = { Ru, pu, x(Ku) };
+												xu = ou(Nu);
+												C[c] = xu;
+												c = o(-6064);
+												ou = Y[hu];
+												xu, Ku, Ru = o(-6182), 28, -60;
+												C[c] = ou;
+												mu = o(-5955);
+												ou = h[xu];
+												Tu, xu = o(-5964), o(-6084);
+												c = ou[xu];
+												xu = o(-6170);
+												ou = c(xu);
+												Nu = h[mu];
+												mu, c, pu = o(-6084), o(-6087), 0;
+												xu = Nu[mu];
+												mu = 1;
+												Nu = xu(mu, Ru, pu, Ku);
+												ou[c] = Nu;
+												mu = o(-5955);
+												Nu = h[mu];
+												pu, Ru, mu = 26, 20, o(-6131);
+												xu = Nu[mu];
+												mu, c = 30, o(-6120);
+												Nu = xu(mu, Ru);
+												ou[c] = Nu;
+												Nu, c, xu = o(-6182), o(-6117), 1;
+												ou[c] = xu;
+												xu, c = 10, o(-5948);
+												ou[c] = xu;
+												xu, c = G, o(-6064);
+												ou[c] = xu;
+												xu = h[Nu];
+												Nu = o(-6084);
+												c = xu[Nu];
+												Ku, Nu = 9, o(-6170);
+												xu = c(Nu);
+												Ru = o(-5955);
+												mu = h[Ru];
+												Ru = o(-6131);
+												Nu = mu[Ru];
+												Ru, c = 74, o(-6087);
+												mu = Nu(Ru, pu);
+												xu[c] = mu;
+												c, pu = o(-6071), o(-6133);
+												Ru = Y[m[7]];
+												mu = Ru[pu];
+												ru, Ru = .5, o(-6029);
+												Nu = mu[Ru];
+												xu[c] = Nu;
+												c, Nu, pu = o(-6117), .15, o(-6089);
+												xu[c] = Nu;
+												Nu, c = 0, o(-6067);
+												xu[c] = Nu;
+												Nu, c = 10, o(-5948);
+												xu[c] = Nu;
+												c, Nu = o(-6064), ou;
+												xu[c] = Nu;
+												c = Y[m[8]];
+												Ru = h[pu];
+												pu = o(-6084);
+												mu = Ru[pu];
+												pu = 0;
+												Ru = { mu(pu, Ku) };
+												Nu = c(xu, x(Ru));
+												c = Y[m[9]];
+												Ku = o(-5964);
+												pu = Y[m[7]];
+												Ru = pu[Ku];
+												pu = o(-6180);
+												mu = Ru[pu];
+												pu, Ku, Ru = .35, 1, 1;
+												Nu = c(xu, mu, Ru, pu);
+												pu, mu = o(-5955), o(-6182);
+												Nu = h[mu];
+												mu = o(-6084);
+												c = Nu[mu];
+												mu = o(-5972);
+												Nu = c(mu);
+												Ru = h[pu];
+												c = o(-6087);
+												pu, Yu = o(-5958), .5;
+												mu = Ru[pu];
+												pu = 1;
+												Ru = mu(pu, Ku);
+												mu = 1;
+												Nu[c] = Ru;
+												c, Ku = o(-6117), o(-5964);
+												Nu[c] = mu;
+												mu, c = o(-6065), o(-6151);
+												Nu[c] = mu;
+												pu = Y[m[7]];
+												cu = o(-6053);
+												Ru = pu[Ku];
+												c, pu = o(-6055), o(-6025);
+												mu = Ru[pu];
+												Nu[c] = mu;
+												mu, c, Ru = 12, o(-6012), o(-5953);
+												Nu[c] = mu;
+												c, mu = o(-5948), 11;
+												Nu[c] = mu;
+												c = Y[m[10]];
+												mu = c(Nu, Ru);
+												mu, c = xu, o(-6064);
+												Nu[c] = mu;
+												Ru = o(-6182);
+												mu = h[Ru];
+												Ru = o(-6084);
+												c = mu[Ru];
+												Ru = o(-5972);
+												mu = c(Ru);
+												Ru = H();
+												Y[Ru] = mu;
+												mu = o(-6189);
+												c = Y[Ru];
+												Ku = h[cu];
+												cu = o(-6084);
+												pu = Ku[cu];
+												cu = 1;
+												Ku = pu(cu, Yu);
+												cu = o(-5955);
+												c[mu] = Ku;
+												c = Y[Ru];
+												Ku = h[cu];
+												Yu, mu, cu = .5, o(-6120), o(-5958);
+												pu = Ku[cu];
+												cu = 1;
+												Ku = pu(cu, Yu);
+												c[mu] = Ku;
+												Yu, cu = 20, o(-5955);
+												c = Y[Ru];
+												Ku = h[cu];
+												mu, cu = o(-6087), o(-6131);
+												pu = Ku[cu];
+												cu = 110;
+												Ku = pu(cu, Yu);
+												pu = 1;
+												c[mu] = Ku;
+												mu = o(-6117);
+												c = Y[Ru];
+												c[mu] = pu;
+												c = Y[Ru];
+												pu, mu = o(-6016), o(-6151);
+												c[mu] = pu;
+												mu = o(-6055);
+												c = Y[Ru];
+												Yu = o(-6109);
+												cu = Y[m[7]];
+												Ku = cu[Yu];
+												cu = o(-6003);
+												pu = Ku[cu];
+												c[mu] = pu;
+												pu, mu = 11, o(-6012);
+												c = Y[Ru];
+												Yu = o(-6193);
+												c[mu] = pu;
+												c = Y[Ru];
+												cu = h[Yu];
+												Yu, mu = o(-6122), o(-6122);
+												Ku = cu[Yu];
+												cu = o(-6165);
+												pu = Ku[cu];
+												Ku = o(-6049);
+												c[mu] = pu;
+												Yu, cu, pu = -60, o(-5955), 11;
+												c = Y[Ru];
+												mu = o(-5948);
+												c[mu] = pu;
+												c = Y[m[10]];
+												pu = Y[Ru];
+												mu = c(pu, Ku);
+												c = Y[Ru];
+												mu, pu = o(-6064), ou;
+												c[mu] = pu;
+												pu = o(-6182);
+												mu = h[pu];
+												pu = o(-6084);
+												c = mu[pu];
+												pu = o(-6170);
+												mu = c(pu);
+												c = o(-6087);
+												Ku = h[cu];
+												cu = o(-6084);
+												pu = Ku[cu];
+												cu, ju = 1, 0;
+												Ku = pu(cu, Yu, ju, au);
+												mu[c] = Ku;
+												cu = o(-5955);
+												Ku = h[cu];
+												cu, c, Yu = o(-6131), o(-6120), 58;
+												pu = Ku[cu];
+												cu = 30;
+												Ku = pu(cu, Yu);
+												mu[c] = Ku;
+												Ku, pu, c, Yu = o(-6182), 1, o(-6117), o(-6053);
+												mu[c] = pu;
+												ju, c, au, pu = .5, o(-5948), .5, 10;
+												mu[c] = pu;
+												pu, c = G, o(-6064);
+												mu[c] = pu;
+												pu = h[Ku];
+												Ku = o(-6084);
+												c = pu[Ku];
+												Ku = o(-6170);
+												pu = c(Ku);
+												Hu = 0;
+												c = o(-6189);
+												cu = h[Yu];
+												Yu = o(-6084);
+												Ku = cu[Yu];
+												Yu = 0;
+												cu = Ku(Yu, ju);
+												pu[c] = cu;
+												c, Yu = o(-6120), o(-5955);
+												cu = h[Yu];
+												Yu, ju = o(-6084), 0;
+												Ku = cu[Yu];
+												Yu = 0;
+												cu = Ku(Yu, ju, au, Hu);
+												pu[c] = cu;
+												Yu, ju, c = o(-5955), 92, o(-6087);
+												cu = h[Yu];
+												Yu = o(-6131);
+												Ku = cu[Yu];
+												Yu = 92;
+												cu = Ku(Yu, ju);
+												pu[c] = cu;
+												ju, c = o(-6133), o(-6071);
+												Yu = Y[m[7]];
+												cu = Yu[ju];
+												Yu = o(-6029);
+												Ku = cu[Yu];
+												pu[c] = Ku;
+												c, Ku = o(-6117), .05;
+												pu[c] = Ku;
+												Ku, au, ju, c = 0, 0, o(-6089), o(-6067);
+												pu[c] = Ku;
+												Ku, c = 10, o(-5948);
+												pu[c] = Ku;
+												c, Ku = o(-6064), mu;
+												pu[c] = Ku;
+												c = Y[m[8]];
+												Yu = h[ju];
+												ju = o(-6084);
+												cu = Yu[ju];
+												ju = 1;
+												Yu = { cu(ju, au) };
+												au = o(-5964);
+												Ku = c(pu, x(Yu));
+												c = Y[m[9]];
+												ju = Y[m[7]];
+												Yu = ju[au];
+												ju = o(-6180);
+												cu = Yu[ju];
+												Yu, ju = 1.25, .3;
+												Ku = c(pu, cu, Yu, ju);
+												Yu = o(-6182);
+												cu = H();
+												Y[cu] = Ku;
+												Ku = h[Yu];
+												Hu, Yu = o(-6053), o(-6084);
+												c = Ku[Yu];
+												Yu = o(-6170);
+												Ku = c(Yu);
+												Yu = H();
+												Y[Yu] = Ku;
+												Ku = o(-6189);
+												c = Y[Yu];
+												au = h[Hu];
+												Hu = o(-6084);
+												ju = au[Hu];
+												Hu = .5;
+												au = ju(Hu, ru);
+												c[Ku] = au;
+												c = Y[Yu];
+												Ku, ru, Hu = o(-6120), .5, o(-5955);
+												au = h[Hu];
+												Hu = o(-5958);
+												ju = au[Hu];
+												Hu = .5;
+												au = ju(Hu, ru);
+												Hu = o(-5955);
+												c[Ku] = au;
+												Ku, ru = o(-6087), 1;
+												c = Y[Yu];
+												au = h[Hu];
+												Hu = o(-5958);
+												ju = au[Hu];
+												Hu = 1;
+												au = ju(Hu, ru);
+												c[Ku] = au;
+												Ku = o(-6071);
+												c = Y[Yu];
+												ru = o(-5964);
+												Hu = Y[m[7]];
+												au = Hu[ru];
+												ru, Hu = o(-6089), o(-6100);
+												ju = au[Hu];
+												c[Ku] = ju;
+												Ku, ju = o(-6117), .72;
+												c = Y[Yu];
+												c[Ku] = ju;
+												c = Y[Yu];
+												ju, Ku = 0, o(-6067);
+												c[Ku] = ju;
+												c = Y[Yu];
+												Ku, ju = o(-5948), 9;
+												c[Ku] = ju;
+												c = Y[Yu];
+												ju, Ku = pu, o(-6064);
+												c[Ku] = ju;
+												c = Y[m[8]];
+												ju = Y[Yu];
+												Hu = h[ru];
+												ru = o(-6084);
+												au = Hu[ru];
+												ru = 1;
+												Hu = { au(ru, bu) };
+												Ku = c(ju, x(Hu));
+												ju, bu = o(-6182), .5;
+												Ku = h[ju];
+												ju, ru = o(-6084), o(-6053);
+												c = Ku[ju];
+												ju = o(-6170);
+												Ku = c(ju);
+												ju = H();
+												Y[ju] = Ku;
+												c = Y[ju];
+												Ku = o(-6189);
+												Hu = h[ru];
+												ru = o(-6084);
+												au = Hu[ru];
+												ru = .5;
+												Hu = au(ru, bu);
+												c[Ku] = Hu;
+												ru, bu = o(-5955), .5;
+												c = Y[ju];
+												Ku = o(-6120);
+												Hu = h[ru];
+												ru = o(-5958);
+												au = Hu[ru];
+												ru = .5;
+												Hu = au(ru, bu);
+												c[Ku] = Hu;
+												ru, Ku = o(-5955), o(-6087);
+												c = Y[ju];
+												Hu = h[ru];
+												ru = o(-5958);
+												au = Hu[ru];
+												ru, bu = 1, 1;
+												Hu = au(ru, bu);
+												c[Ku] = Hu;
+												au = 1;
+												c = Y[ju];
+												Ku = o(-6117);
+												c[Ku] = au;
+												c = Y[ju];
+												au, Ku, bu = 11, o(-5948), o(-6089);
+												c[Ku] = au;
+												c = Y[ju];
+												au, Ku = pu, o(-6064);
+												c[Ku] = au;
+												c = Y[m[8]];
+												au = Y[ju];
+												ru = h[bu];
+												bu = o(-6084);
+												Hu = ru[bu];
+												bu = 1;
+												ru = { Hu(bu, du) };
+												Ku = c(au, x(ru));
+												du = o(-5964);
+												c = Y[m[9]];
+												au = Y[ju];
+												bu = Y[m[7]];
+												ru = bu[du];
+												bu = o(-6025);
+												Hu = ru[bu];
+												ru, bu = 1.5, .3;
+												Ku = c(au, Hu, ru, bu);
+												Hu = 100;
+												au = H();
+												Y[au] = Ku;
+												c = Y[m[11]];
+												ru = 2;
+												zu = Y[m[7]];
+												du = zu[Ou];
+												zu = o(-5961);
+												bu = du[zu];
+												du = 12;
+												Ku = c(pu, Hu, ru, bu, du);
+												ru = 82;
+												Hu = H();
+												bu = 1.5;
+												Y[Hu] = Ku;
+												N = 7914213;
+												c = Y[m[11]];
+												Ou = Y[m[7]];
+												zu = Ou[Vu];
+												Ou = o(-5998);
+												du = zu[Ou];
+												zu = 12;
+												Ku = c(pu, ru, bu, du, zu);
+												ru = H();
+												Y[ru] = Ku;
+												bu = o(-6182);
+												Ku = h[bu];
+												Vu, bu = .5, o(-6084);
+												c = Ku[bu];
+												bu = o(-6129);
+												Ku = c(bu);
+												bu = H();
+												Y[bu] = Ku;
+												c = Y[bu];
+												Ku, Ou = o(-6189), o(-6053);
+												zu = h[Ou];
+												Ou = o(-6084);
+												du = zu[Ou];
+												Ou = .5;
+												zu = du(Ou, Vu);
+												Ou = o(-5955);
+												c[Ku] = zu;
+												c = Y[bu];
+												zu = h[Ou];
+												Ou, Vu = o(-5958), .5;
+												du = zu[Ou];
+												Ku, Ou = o(-6120), .5;
+												zu = du(Ou, Vu);
+												Ou, Vu = o(-5955), 62;
+												c[Ku] = zu;
+												Ku = o(-6087);
+												c = Y[bu];
+												zu = h[Ou];
+												Ou = o(-6131);
+												du = zu[Ou];
+												Ou = 62;
+												zu = du(Ou, Vu);
+												c[Ku] = zu;
+												c = Y[bu];
+												Ku, du = o(-6117), 1;
+												c[Ku] = du;
+												zu = o(-6017);
+												c = Y[bu];
+												Ou, Ku = o(-6027), o(-6031);
+												du = f[zu];
+												c[Ku] = du;
+												Vu = 226;
+												c = Y[bu];
+												Ku = o(-6007);
+												zu = h[Ou];
+												Ou = o(-6195);
+												du = zu[Ou];
+												Ou = 255;
+												zu = du(Ou, Vu, Qu);
+												c[Ku] = zu;
+												Ku = o(-6050);
+												c = Y[bu];
+												Vu = o(-6193);
+												Ou = h[Vu];
+												Vu = o(-6050);
+												zu = Ou[Vu];
+												Vu, Ou = o(-6089), o(-6183);
+												du = zu[Ou];
+												c[Ku] = du;
+												Ku, du = o(-5948), 13;
+												c = Y[bu];
+												c[Ku] = du;
+												c = Y[bu];
+												Ku, du = o(-6064), pu;
+												c[Ku] = du;
+												c = Y[m[8]];
+												du = Y[bu];
+												Ou = h[Vu];
+												Qu, Vu = 0, o(-6084);
+												zu = Ou[Vu];
+												Vu = 1;
+												Ou = { zu(Vu, Qu) };
+												Ku = c(du, x(Ou));
+												Qu = o(-5964);
+												c = Y[m[9]];
+												du = Y[bu];
+												Vu = Y[m[7]];
+												Ou = Vu[Qu];
+												Vu = o(-6025);
+												zu = Ou[Vu];
+												Vu, Ou, Qu = .25, 2, 4;
+												Ku = c(du, zu, Ou, Vu);
+												Vu, zu = o(-5955), o(-6182);
+												du = H();
+												Y[du] = Ku;
+												Ku = h[zu];
+												zu = o(-6084);
+												c = Ku[zu];
+												zu = o(-5972);
+												Ku = c(zu);
+												Ou = h[Vu];
+												Vu = o(-6131);
+												zu = Ou[Vu];
+												Vu, c = 112, o(-6120);
+												Ou = zu(Vu, Qu);
+												Ku[c] = Ou;
+												c, Vu = o(-6087), o(-5955);
+												Ou = h[Vu];
+												Vu = o(-6131);
+												zu = Ou[Vu];
+												Vu, Qu = 300, 40;
+												Ou = zu(Vu, Qu);
+												Ku[c] = Ou;
+												c, zu = o(-6117), 1;
+												Ku[c] = zu;
+												zu, c = o(-5978), o(-6151);
+												Ku[c] = zu;
+												c = o(-6055);
+												Vu = Y[m[7]];
+												Qu = o(-6109);
+												Ou = Vu[Qu];
+												Qu, Vu = o(-6193), o(-6020);
+												zu = Ou[Vu];
+												Ku[c] = zu;
+												zu, c = 36, o(-6012);
+												Ku[c] = zu;
+												Vu = h[Qu];
+												Qu, c = o(-6122), o(-6122);
+												Ou = Vu[Qu];
+												Vu = o(-6059);
+												zu = Ou[Vu];
+												Ku[c] = zu;
+												c, zu = o(-5948), 11;
+												Ku[c] = zu;
+												Ou = o(-6118);
+												c = Y[m[10]];
+												zu = c(Ku, Ou);
+												c, Ou, Qu, zu = o(-6064), o(-6182), o(-6039), mu;
+												Ku[c] = zu;
+												zu = h[Ou];
+												Ou = o(-6084);
+												c = zu[Ou];
+												Ou = o(-5995);
+												zu = c(Ou, Ku);
+												Vu = h[Qu];
+												Qu, c = o(-6084), o(-6021);
+												Ou = Vu[Qu];
+												gu = h[Wu];
+												Wu = o(-6084);
+												vu = gu[Wu];
+												Wu = 0;
+												Ju = Y[m[7]];
+												Zu = Ju[Lu];
+												Ju = o(-5998);
+												fu = Zu[Ju];
+												gu = vu(Wu, fu);
+												fu = o(-6185);
+												Wu = h[fu];
+												fu = o(-6084);
+												vu = Wu[fu];
+												Lu = Y[m[7]];
+												Ju = Lu[lu];
+												Lu = o(-6025);
+												Zu = Ju[Lu];
+												fu = .45;
+												Wu = vu(fu, Zu);
+												Zu = o(-6185);
+												fu = h[Zu];
+												Zu = o(-6084);
+												vu = fu[Zu];
+												lu = Y[m[7]];
+												Lu = lu[Tu];
+												lu, Zu = o(-6180), .75;
+												Ju = Lu[lu];
+												fu = vu(Zu, Ju);
+												Ju = o(-6185);
+												Zu = h[Ju];
+												Ju = o(-6084);
+												vu = Zu[Ju];
+												Tu = Y[m[7]];
+												Ju = 1;
+												lu = Tu[iu];
+												Tu = o(-5961);
+												Lu = lu[Tu];
+												Zu = { vu(Ju, Lu) };
+												Qu = {
+														gu,
+														Wu,
+														fu,
+														x(Zu),
+													};
+												Vu = Ou(Qu);
+												zu[c] = Vu;
+												Vu = o(-6182);
+												Ou = h[Vu];
+												vu, Vu = o(-5955), o(-6084);
+												c = Ou[Vu];
+												Vu = o(-5972);
+												Ou = c(Vu);
+												gu, c = 48, o(-6120);
+												Qu = h[vu];
+												vu = o(-6131);
+												Vu = Qu[vu];
+												vu = 115;
+												Qu = Vu(vu, gu);
+												Ou[c] = Qu;
+												vu = o(-5955);
+												Qu = h[vu];
+												gu, Zu, vu, c = 18, o(-6185), o(-6131), o(-6087);
+												Vu = Qu[vu];
+												vu = 280;
+												Qu = Vu(vu, gu);
+												Ou[c] = Qu;
+												Vu, gu, c = 1, o(-5964), o(-6117);
+												Ou[c] = Vu;
+												c, Vu = o(-6151), o(-6075);
+												Ou[c] = Vu;
+												vu = Y[m[7]];
+												c = o(-6055);
+												Qu = vu[gu];
+												vu = o(-6025);
+												Vu = Qu[vu];
+												gu = o(-6193);
+												Ou[c] = Vu;
+												c, Vu = o(-6012), 13;
+												Ou[c] = Vu;
+												Tu, iu, c = o(-5964), o(-5964), o(-6122);
+												vu = h[gu];
+												gu = o(-6122);
+												Qu = vu[gu];
+												vu = o(-6059);
+												Vu = Qu[vu];
+												Ou[c] = Vu;
+												c, Qu, Vu = o(-5948), o(-5953), 11;
+												Ou[c] = Vu;
+												c = Y[m[10]];
+												gu = o(-6039);
+												Vu = c(Ou, Qu);
+												Vu, Qu, c = mu, o(-6182), o(-6064);
+												Ou[c] = Vu;
+												Vu = h[Qu];
+												Qu = o(-6084);
+												c = Vu[Qu];
+												Qu = o(-5995);
+												Vu = c(Qu, Ou);
+												c = o(-6021);
+												vu = h[gu];
+												gu = o(-6084);
+												Qu = vu[gu];
+												fu = h[Zu];
+												Zu = o(-6084);
+												Wu = fu[Zu];
+												lu = Y[m[7]];
+												Lu = lu[Tu];
+												Zu, lu = 0, o(-5998);
+												Ju = Lu[lu];
+												fu = Wu(Zu, Ju);
+												Ju = o(-6185);
+												Zu = h[Ju];
+												Ju = o(-6084);
+												Wu = Zu[Ju];
+												Ju = 1;
+												Tu = Y[m[7]];
+												lu = Tu[iu];
+												Tu = o(-6180);
+												Lu = lu[Tu];
+												Zu = { Wu(Ju, Lu) };
+												gu = { fu, x(Zu) };
+												vu = Qu(gu);
+												Vu[c] = vu;
+												Wu, vu = o(-6053), o(-6182);
+												Qu = h[vu];
+												vu = o(-6084);
+												c = Qu[vu];
+												vu = o(-6170);
+												Qu = c(vu);
+												Ju = 0;
+												gu = h[Wu];
+												c, fu, Wu = o(-6189), .5, o(-6084);
+												vu = gu[Wu];
+												Zu, Wu = .5, 1;
+												gu = vu(Wu, fu);
+												fu = 0;
+												Qu[c] = gu;
+												Lu, c, Wu = 72, o(-6120), o(-5955);
+												gu = h[Wu];
+												Wu = o(-6084);
+												vu = gu[Wu];
+												Wu = 1;
+												gu = vu(Wu, fu, Zu, Ju);
+												Wu = o(-5955);
+												Qu[c] = gu;
+												fu, c = 80, o(-6087);
+												gu = h[Wu];
+												Wu = o(-6131);
+												vu = gu[Wu];
+												Wu = 200;
+												gu = vu(Wu, fu);
+												Au = 1;
+												Qu[c] = gu;
+												Wu = Y[m[7]];
+												c, fu = o(-6071), o(-6133);
+												gu = Wu[fu];
+												fu, Wu = o(-6089), o(-6029);
+												vu = gu[Wu];
+												Qu[c] = vu;
+												vu, c = .1, o(-6117);
+												Qu[c] = vu;
+												c, vu = o(-6067), 0;
+												Qu[c] = vu;
+												vu, c = 11, o(-5948);
+												Qu[c] = vu;
+												vu, c = mu, o(-6064);
+												Qu[c] = vu;
+												Zu, eu = 14, 1;
+												c = Y[m[8]];
+												Wu = h[fu];
+												fu = o(-6084);
+												gu = Wu[fu];
+												fu, Ju = 0, 1;
+												Wu = { gu(fu, Zu) };
+												Zu = o(-5964);
+												vu = c(Qu, x(Wu));
+												c = Y[m[9]];
+												fu = Y[m[7]];
+												Wu = fu[Zu];
+												fu = o(-6180);
+												gu = Wu[fu];
+												Zu, Wu, fu = o(-5955), 1.25, .4;
+												vu = c(Qu, gu, Wu, fu);
+												Wu = o(-6182);
+												gu = h[Wu];
+												Wu = o(-6084);
+												c = gu[Wu];
+												Wu = o(-6129);
+												gu = c(Wu);
+												fu = h[Zu];
+												c, Zu = o(-6087), o(-5958);
+												Wu = fu[Zu];
+												Zu = 1;
+												fu = Wu(Zu, Ju);
+												gu[c] = fu;
+												Wu, Ju, c, fu = 1, 130, o(-6117), o(-5963);
+												gu[c] = Wu;
+												c, yu, Zu = o(-6031), 6, o(-6027);
+												Wu = f[fu];
+												gu[c] = Wu;
+												c = o(-6007);
+												fu = h[Zu];
+												Zu = o(-6195);
+												Wu = fu[Zu];
+												Zu = 170;
+												fu = Wu(Zu, Ju, Lu);
+												iu = 28;
+												gu[c] = fu;
+												Wu, c, Ju = .35, o(-6013), o(-6193);
+												gu[c] = Wu;
+												c = o(-6050);
+												Zu = h[Ju];
+												Ju = o(-6050);
+												fu = Zu[Ju];
+												Zu = o(-6183);
+												Wu = fu[Zu];
+												Lu = 14;
+												gu[c] = Wu;
+												Wu, c, Ju = 11, o(-5948), o(-6089);
+												gu[c] = Wu;
+												c, Wu = o(-6064), Qu;
+												gu[c] = Wu;
+												c = Y[m[8]];
+												Zu = h[Ju];
+												Ju = o(-6084);
+												fu = Zu[Ju];
+												Ju = 0;
+												Zu = { fu(Ju, Lu) };
+												Ju = o(-5955);
+												Wu = c(gu, x(Zu));
+												fu = o(-6182);
+												Wu = h[fu];
+												fu = o(-6084);
+												c = Wu[fu];
+												fu = o(-6170);
+												Wu = c(fu);
+												lu, c = 14, o(-6087);
+												Zu = h[Ju];
+												Ju = o(-5958);
+												fu = Zu[Ju];
+												Ju = 1;
+												Lu = 1;
+												Zu = fu(Ju, Lu);
+												Wu[c] = Zu;
+												c = o(-6071);
+												Ju = Y[m[7]];
+												Lu = o(-6133);
+												Zu = Ju[Lu];
+												Ju = o(-6186);
+												fu = Zu[Ju];
+												Wu[c] = fu;
+												c, fu = o(-6117), .35;
+												Wu[c] = fu;
+												c, fu = o(-6067), 0;
+												Wu[c] = fu;
+												Lu, fu, Tu, c = o(-6089), 11, 10, o(-5948);
+												Wu[c] = fu;
+												fu, c = Qu, o(-6064);
+												Wu[c] = fu;
+												c = Y[m[8]];
+												Ju = h[Lu];
+												Lu = o(-6084);
+												Zu = Ju[Lu];
+												Lu = 0;
+												Ju = { Zu(Lu, lu) };
+												fu = c(Wu, x(Ju));
+												Zu = o(-6182);
+												fu = h[Zu];
+												Lu, Zu = o(-5955), o(-6084);
+												c = fu[Zu];
+												Zu = o(-6129);
+												fu = c(Zu);
+												c = o(-6087);
+												Ju = h[Lu];
+												Lu = o(-6131);
+												Zu = Ju[Lu];
+												Lu, lu = 52, 52;
+												Ju = Zu(Lu, lu);
+												Lu = o(-5955);
+												fu[c] = Ju;
+												c = o(-6120);
+												Ju = h[Lu];
+												Lu = o(-6131);
+												Zu = Ju[Lu];
+												lu, Lu = 14, 12;
+												Ju = Zu(Lu, lu);
+												fu[c] = Ju;
+												c, lu = o(-6071), o(-6133);
+												Lu = Y[m[7]];
+												Ju = Lu[lu];
+												Lu = o(-6070);
+												Zu = Ju[Lu];
+												fu[c] = Zu;
+												Zu, lu, c = .1, o(-6193), o(-6117);
+												fu[c] = Zu;
+												Zu, c = T, o(-6031);
+												fu[c] = Zu;
+												Lu = h[lu];
+												c, lu = o(-6050), o(-6050);
+												Ju = Lu[lu];
+												Lu = o(-6183);
+												Zu = Ju[Lu];
+												lu = o(-6089);
+												fu[c] = Zu;
+												c, Zu = o(-5948), 12;
+												fu[c] = Zu;
+												Zu, c = Qu, o(-6064);
+												fu[c] = Zu;
+												c = Y[m[8]];
+												Lu = h[lu];
+												lu = o(-6084);
+												Ju = Lu[lu];
+												lu = 0;
+												Lu = { Ju(lu, Tu) };
+												Zu = c(fu, x(Lu));
+												c = Y[m[9]];
+												Tu = o(-5964);
+												lu = Y[m[7]];
+												Lu = lu[Tu];
+												lu = o(-6123);
+												Ju = Lu[lu];
+												Lu, lu = 1, .4;
+												Zu = c(fu, Ju, Lu, lu);
+												Ju = o(-6182);
+												Zu = h[Ju];
+												Ju = o(-6084);
+												c = Zu[Ju];
+												Ju = o(-5972);
+												Zu = c(Ju);
+												lu, Tu = o(-5955), 12;
+												Lu = h[lu];
+												lu = o(-6131);
+												Ju = Lu[lu];
+												c, lu = o(-6120), 72;
+												Lu = Ju(lu, Tu);
+												Zu[c] = Lu;
+												Tu, c, lu = 14, o(-6087), o(-5955);
+												Lu = h[lu];
+												lu = o(-6131);
+												Ju = Lu[lu];
+												lu = 120;
+												Lu = Ju(lu, Tu);
+												Zu[c] = Lu;
+												Ju, c = 1, o(-6117);
+												Zu[c] = Ju;
+												Tu, Ju, c = o(-6109), o(-6194), o(-6151);
+												Zu[c] = Ju;
+												lu = Y[m[7]];
+												c = o(-6055);
+												Lu = lu[Tu];
+												lu = o(-6134);
+												Ju = Lu[lu];
+												Zu[c] = Ju;
+												Ju, Tu, c = 10, o(-6193), o(-6012);
+												Zu[c] = Ju;
+												lu = h[Tu];
+												Tu, c = o(-6122), o(-6122);
+												Lu = lu[Tu];
+												lu = o(-6059);
+												Ju = Lu[lu];
+												Zu[c] = Ju;
+												Tu, Ju, c, Lu = o(-5955), 12, o(-5948), o(-5953);
+												Zu[c] = Ju;
+												c = Y[m[10]];
+												Ju = c(Zu, Lu);
+												c, Ju, Lu = o(-6064), Qu, o(-6182);
+												Zu[c] = Ju;
+												Ju = h[Lu];
+												Lu = o(-6084);
+												c = Ju[Lu];
+												Lu = o(-5972);
+												Ju = c(Lu);
+												c = o(-6120);
+												lu = h[Tu];
+												Tu = o(-6131);
+												Lu = lu[Tu];
+												Tu = 72;
+												lu = Lu(Tu, iu);
+												Tu = o(-5955);
+												Ju[c] = lu;
+												iu = 38;
+												lu = h[Tu];
+												Tu = o(-6131);
+												Lu = lu[Tu];
+												Tu = 120;
+												lu = Lu(Tu, iu);
+												iu, c = o(-6109), o(-6087);
+												Ju[c] = lu;
+												c, Lu = o(-6117), 1;
+												Ju[c] = Lu;
+												c, Lu = o(-6151), l;
+												Ju[c] = Lu;
+												Tu = Y[m[7]];
+												c = o(-6055);
+												lu = Tu[iu];
+												iu, Tu = o(-6193), o(-6020);
+												Lu = lu[Tu];
+												Ju[c] = Lu;
+												c, Lu = o(-6012), 13;
+												Ju[c] = Lu;
+												Lu, c = 15277259 ~= 3143368, o(-6024);
+												Ju[c] = Lu;
+												c = o(-6122);
+												Tu = h[iu];
+												iu = o(-6122);
+												lu = Tu[iu];
+												iu, Tu = o(-6193), o(-6059);
+												Lu = lu[Tu];
+												Ju[c] = Lu;
+												c = o(-6162);
+												Tu = h[iu];
+												iu = o(-6162);
+												lu = Tu[iu];
+												Tu = o(-6034);
+												Lu = lu[Tu];
+												Ju[c] = Lu;
+												Lu, lu, c = 12, o(-5953), o(-5948);
+												Ju[c] = Lu;
+												c = Y[m[10]];
+												Lu = c(Ju, lu);
+												lu, c, Lu = o(-6182), o(-6064), Qu;
+												Ju[c] = Lu;
+												iu = o(-6053);
+												Lu = h[lu];
+												lu = o(-6084);
+												c = Lu[lu];
+												lu = o(-6170);
+												Lu = c(lu);
+												c = o(-6189);
+												Tu = h[iu];
+												iu = o(-6084);
+												lu = Tu[iu];
+												iu = .5;
+												Tu = lu(iu, eu);
+												iu = o(-5955);
+												Lu[c] = Tu;
+												Tu = h[iu];
+												c, iu, eu = o(-6120), o(-6084), 0;
+												lu = Tu[iu];
+												iu = .5;
+												Tu = lu(iu, eu, Au, tu);
+												eu, iu = 138, o(-5955);
+												Lu[c] = Tu;
+												Tu = h[iu];
+												iu = o(-6131);
+												lu = Tu[iu];
+												iu = 600;
+												Tu = lu(iu, eu);
+												eu, c = o(-6133), o(-6087);
+												Lu[c] = Tu;
+												iu = Y[m[7]];
+												tu, c = 0, o(-6071);
+												Tu = iu[eu];
+												iu = o(-6186);
+												lu = Tu[iu];
+												Lu[c] = lu;
+												c, lu = o(-6117), .1;
+												Lu[c] = lu;
+												c, lu, eu = o(-6067), 0, o(-6089);
+												Lu[c] = lu;
+												c, lu = o(-5948), 10;
+												Lu[c] = lu;
+												lu, c = G, o(-6064);
+												Lu[c] = lu;
+												c = Y[m[8]];
+												iu = h[eu];
+												Au, eu = 16, o(-6084);
+												Tu = iu[eu];
+												eu = 0;
+												iu = { Tu(eu, Au) };
+												lu = c(Lu, x(iu));
+												Au = o(-5964);
+												c = Y[m[9]];
+												eu = Y[m[7]];
+												iu = eu[Au];
+												eu = o(-6123);
+												Tu = iu[eu];
+												iu, Au, eu = 1, 16, .45;
+												lu = c(Lu, Tu, iu, eu);
+												Tu = o(-6182);
+												lu = h[Tu];
+												Tu, eu = o(-6084), o(-5955);
+												c = lu[Tu];
+												Tu = o(-6170);
+												lu = c(Tu);
+												c = o(-6120);
+												iu = h[eu];
+												eu = o(-6131);
+												Tu = iu[eu];
+												eu = 20;
+												iu = Tu(eu, Au);
+												eu = o(-5955);
+												lu[c] = iu;
+												c = o(-6087);
+												iu = h[eu];
+												eu = o(-6084);
+												Tu = iu[eu];
+												Au, eu = -40, 1;
+												iu = Tu(eu, Au, tu, yu);
+												lu[c] = iu;
+												Tu, c = 1, o(-6117);
+												lu[c] = Tu;
+												c, Tu = o(-5948), 11;
+												lu[c] = Tu;
+												c, Tu = o(-6064), Lu;
+												lu[c] = Tu;
+												c = {};
+												Tu = c;
+												eu = Y[m[12]];
+												c = 1;
+												iu = #eu;
+												eu = iu;
+												iu = 1;
+												Au = iu;
+												iu = 0;
+												tu = Au < iu;
+												iu = c - Au;
+											else
+												N = Y[m[1]];
+												a = o(-6099);
+												a = N[a];
+												j = Y[m[2]];
+												c = { a(N, j) };
+												N, c = h[o(-6091)], { x(c) };
+											end;
+										else
+											if N < 16245448 then
+												c, N = j, 15083408;
+											else
+												Z, j = o(-6121), R[1];
+												c = Y[m[1]];
+												b = Y[m[2]];
+												z = Y[m[1]];
+												r = b - z;
+												l, f = 1, 5;
+												z = h[Z];
+												Z = o(-6092);
+												b = z[Z];
+												Z = j * f;
+												f = 0;
+												z = b(Z, f, l);
+												a = r * z;
+												N = c + a;
+												b = o(-6121);
+												Y[m[1]] = N;
+												r = h[b];
+												b = o(-6094);
+												a = r[b];
+												z = Y[m[2]];
+												Z = Y[m[1]];
+												b = z - Z;
+												r = a(b);
+												a = .1;
+												c = r < a;
+												N = c and 2614734 or 9220785;
+											end;
+										end;
+									else
+										if 16616965 > N then
+											N, c = h[o(-6127)], { j };
+										elseif N < 16673103 then
+											N, a = h[o(-6008)], o(-6036);
+											j = h[a];
+											a = o(-6088);
+											c = j[a];
+											a = .2;
+											j = c(a);
+											c = {};
+										elseif 16701368 > N then
+											F, N = q, P;
+											N = q and 15989748 or 11405829;
+										else
+											A, t, T = o(-5955), o(-6184), o(-6182);
+											c = l[T];
+											y, T, D, N = o(-6121), o(-6120), o(-6004), 6382201;
+											e = h[A];
+											A = o(-5958);
+											i = e[A];
+											X = l[t];
+											f = nil;
+											n = h[y];
+											y = o(-6126);
+											k = n[y];
+											G = Y[m[1]];
+											E = l[D];
+											S = G * E;
+											E = o(-6005);
+											G = l[E];
+											y = S + G;
+											n = k(y);
+											y = o(-5977);
+											k = l[y];
+											t = n * k;
+											A = X + t;
+											t = o(-6104);
+											X = l[t];
+											e = i(A, X);
+											c[T] = e;
+											l = nil;
+										end;
+									end;
+								end;
+							end;
+						end;
+					end;
+				end;
+				N = #p;
+				return x(c);
+			end, {}, function(h, o)
+				local x = r(o);
+				local R = function(R, m, p, K, c)
+						return N(h, {
+							R,
+							m,
+							p,
+							K,
+							c,
+						}, o, x);
+					end;
+				return R;
+			end, 0, function(h, o)
+				local x = r(o);
+				local R = function(...)
+						return N(h, { ... }, o, x);
+					end;
+				return R;
+			end, function(h, o)
+				local x = r(o);
+				local R = function(R)
+						return N(h, { R }, o, x);
+					end;
+				return R;
+			end, function()
+				a = a + 1;
+				j[a] = 1;
+				return a;
+			end, function(h)
+				local o, N = 1, h[1];
+				while N do
+					j[N], o = j[N] - 1, 1 + o;
+					if 0 == j[N] then
+						j[N], Y[N] = nil, nil;
+					end;
+					N = h[o];
+				end;
+			end, function(h)
+				for o = 1, #h, 1 do
+					j[h[o]] = 1 + j[h[o]];
+				end;
+				if R then
+					local N = R(true);
+					local x = p(N);
+					x[o(-5969)], x[o(-6172)], x[o(-6140)] = h, b, function()
+							return -2385207;
+						end;
+					return N;
+				else
+					return m({}, { [o(-6172)] = b, [o(-5969)] = h, [o(-6140)] = function()
+							return -2385207;
+						end });
+				end;
+			end, function(h, o)
+				local x = r(o);
+				local R = function()
+						return N(h, {}, o, x);
+					end;
+				return R;
+			end, {}, function(h, o)
+				local x = r(o);
+				local R = function(R, m, p, K)
+						return N(h, {
+							R,
+							m,
+							p,
+							K,
+						}, o, x);
+					end;
+				return R;
+			end;
+		return (z(2232128, {}))(x(c));
+	end)(select, unpack or table[o(-6115)], getmetatable, getfenv and getfenv() or _ENV, newproxy, { ... }, setmetatable);
+end)(...);
